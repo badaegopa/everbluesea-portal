@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>트럼프 2기 레임덕 관찰보고서 v3 | 늘푸른바다연구소</title>
+<style>
+  :root {
+    --bg: #F5F3EE;
+    --header: #2A3D35;
+    --green: #5E9186;
+    --gold: #B8850E;
+    --gold-light: #C9A24B;
+    --red: #C0392B;
+    --border: #DDD8CE;
+    --text: #2C2C2C;
+    --subtext: #555;
+    --card-bg: #FFFFFF;
+    --tag-bg: #EAE7E0;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Georgia, serif; background: var(--bg); color: var(--text); line-height: 1.75; }
+
+  header {
+    background: var(--header);
+    color: #fff;
+    padding: 36px 40px 28px;
+    border-bottom: 3px solid var(--gold);
+  }
+  .inst-label { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold-light); margin-bottom: 10px; }
+  header h1 { font-size: 26px; font-weight: normal; line-height: 1.4; margin-bottom: 10px; }
+  .header-meta { font-size: 12px; color: #aaa; display: flex; gap: 20px; flex-wrap: wrap; }
+  .tag { display: inline-block; background: var(--tag-bg); color: var(--subtext); font-size: 11px; padding: 2px 8px; border-radius: 3px; margin: 2px; font-family: 'Courier New', monospace; }
+  .tag-red { background: #FDECEA; color: var(--red); }
+  .tag-gold { background: #FDF6E3; color: var(--gold); }
+
+  .container { max-width: 900px; margin: 0 auto; padding: 36px 24px 60px; }
+
+  /* ── VERDICT LEAD (서두 결론) ── */
+  .verdict-lead {
+    background: var(--header);
+    color: #fff;
+    padding: 32px 36px;
+    margin-bottom: 40px;
+    border-left: 5px solid var(--gold);
+  }
+  .verdict-lead .vl-label {
+    font-size: 10px;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    margin-bottom: 14px;
+  }
+  .verdict-lead .vl-title {
+    font-size: 20px;
+    font-weight: normal;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    color: #fff;
+  }
+  .verdict-lead .vl-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 14px;
+    margin-top: 16px;
+  }
+  .vl-item { border-top: 1px solid rgba(255,255,255,0.2); padding-top: 10px; }
+  .vl-item .vi-val { font-size: 24px; color: var(--gold-light); font-weight: bold; }
+  .vl-item .vi-val.red { color: #e88; }
+  .vl-item .vi-label { font-size: 11px; color: #bbb; margin-top: 2px; }
+  .vl-path {
+    margin-top: 20px;
+    padding: 14px 16px;
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.15);
+    font-size: 13px;
+    color: #ddd;
+    line-height: 1.7;
+  }
+
+  /* ── NOTICE ── */
+  .notice-box { background: #FDF6E3; border-left: 4px solid var(--gold); padding: 14px 18px; margin-bottom: 32px; font-size: 13px; color: #6B5500; }
+
+  /* ── SECTION ── */
+  .section { margin-bottom: 52px; }
+  .section-title { font-size: 13px; font-weight: bold; letter-spacing: 1.5px; text-transform: uppercase; color: var(--green); border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-bottom: 20px; }
+  h2 { font-size: 19px; font-weight: normal; margin-bottom: 16px; color: var(--header); }
+  h3 { font-size: 15px; font-weight: bold; margin: 20px 0 10px; color: var(--header); }
+  p { margin-bottom: 14px; font-size: 14.5px; }
+
+  /* ── KPI GRID ── */
+  .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 14px; margin-bottom: 32px; }
+  .kpi-card { background: var(--card-bg); border: 1px solid var(--border); border-top: 3px solid var(--green); padding: 16px 14px 14px; text-align: center; }
+  .kpi-card.red { border-top-color: var(--red); }
+  .kpi-card.gold { border-top-color: var(--gold); }
+  .kpi-val { font-size: 28px; color: var(--header); font-weight: bold; }
+  .kpi-val.red { color: var(--red); }
+  .kpi-val.gold { color: var(--gold); }
+  .kpi-label { font-size: 11px; color: var(--subtext); margin-top: 4px; }
+  .kpi-note { font-size: 10px; color: #999; margin-top: 2px; }
+
+  /* ── TABLE ── */
+  table { width: 100%; border-collapse: collapse; font-size: 13px; margin-bottom: 20px; }
+  th { background: var(--header); color: #fff; padding: 9px 12px; text-align: left; font-weight: normal; font-size: 12px; }
+  td { padding: 8px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  tr:nth-child(even) td { background: #F9F7F3; }
+  td.low { color: var(--red); font-weight: bold; }
+  td.note { color: var(--subtext); font-size: 12px; }
+  td.source-org { font-family: 'Courier New', monospace; font-size: 11px; color: var(--green); }
+
+  /* ── TIMELINE ── */
+  .timeline { list-style: none; padding: 0; margin: 0 0 20px; }
+  .timeline li { display: grid; grid-template-columns: 130px 1fr; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 13.5px; align-items: start; }
+  .tl-date { font-family: 'Courier New', monospace; font-size: 11.5px; color: var(--gold); padding-top: 2px; white-space: nowrap; }
+  .tl-ev { line-height: 1.6; }
+  .tl-ev strong { color: var(--red); }
+  .tl-ev em { color: var(--subtext); font-style: normal; font-size: 12px; }
+  .tl-src { font-size: 11px; color: var(--green); font-family: 'Courier New', monospace; display: block; margin-top: 2px; }
+
+  /* ── CHART BOX ── */
+  .chart-box { background: var(--card-bg); border: 1px solid var(--border); padding: 20px; margin-bottom: 24px; }
+  .chart-title { font-size: 12px; color: var(--subtext); margin-bottom: 12px; font-family: 'Courier New', monospace; }
+
+  /* ── LAMBDA BOX (Λ¹² 대입) ── */
+  .lambda-box {
+    background: #EEF4F3;
+    border: 1px solid var(--green);
+    border-left: 4px solid var(--green);
+    padding: 16px 20px;
+    margin: 24px 0;
+  }
+  .lambda-box .lb-label {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--green);
+    margin-bottom: 10px;
+    font-family: 'Courier New', monospace;
+  }
+  .lambda-box .lb-row {
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    gap: 8px;
+    font-size: 13px;
+    margin-bottom: 6px;
+    align-items: start;
+  }
+  .lambda-box .lb-key {
+    font-family: 'Courier New', monospace;
+    color: var(--green);
+    font-size: 12px;
+  }
+  .lambda-box .lb-val { color: var(--text); }
+  .lambda-box .lb-val.warn { color: var(--red); }
+  .lambda-box .lb-val.mid { color: var(--gold); }
+
+  /* ── ANALYSIS CARDS ── */
+  .analysis-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 24px; }
+  @media (max-width: 600px) { .analysis-grid { grid-template-columns: 1fr; } }
+  .analysis-card { background: var(--card-bg); border: 1px solid var(--border); padding: 16px; }
+  .analysis-card .label { font-size: 10px; text-transform: uppercase; letter-spacing: 1px; color: var(--gold); margin-bottom: 8px; }
+  .analysis-card p { font-size: 13px; margin-bottom: 0; }
+
+  /* ── FORMULA BOX ── */
+  .formula-box { background: #F0EEE9; border: 1px solid var(--border); padding: 16px 18px; font-family: 'Courier New', monospace; font-size: 13px; margin-bottom: 16px; line-height: 2; }
+  .formula-box .comment { color: var(--subtext); font-size: 11px; }
+
+  /* ── VERDICT BOX ── */
+  .verdict-box { border: 2px solid var(--red); padding: 20px 22px; margin: 24px 0; background: #FDECEA; }
+  .verdict-box .verdict-label { font-size: 10px; text-transform: uppercase; letter-spacing: 2px; color: var(--red); margin-bottom: 10px; }
+  .verdict-box p { font-size: 14px; color: #5a0a0a; margin-bottom: 8px; }
+
+  /* ── PATHWAY GRID ── */
+  .pathway-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 20px 0; }
+  @media (max-width: 600px) { .pathway-grid { grid-template-columns: 1fr; } }
+  .pathway-card { border: 1px solid var(--border); background: var(--card-bg); padding: 14px; text-align: center; }
+  .pathway-card .p-code { font-size: 22px; color: var(--green); font-weight: bold; margin-bottom: 6px; }
+  .pathway-card.active { border-color: var(--red); background: #FDECEA; }
+  .pathway-card.active .p-code { color: var(--red); }
+  .pathway-card .p-name { font-size: 12px; color: var(--subtext); margin-bottom: 8px; }
+  .pathway-card .p-desc { font-size: 11px; line-height: 1.5; color: var(--text); }
+
+  /* ── SOURCES ── */
+  .source-list { list-style: none; padding: 0; }
+  .source-list li { padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 12px; display: grid; grid-template-columns: 60px 1fr; gap: 10px; align-items: start; }
+  .src-num { font-family: 'Courier New', monospace; color: var(--gold); font-size: 11px; padding-top: 2px; }
+  .src-body .src-org { font-weight: bold; color: var(--header); }
+  .src-body .src-url { color: var(--green); font-family: 'Courier New', monospace; word-break: break-all; }
+  .src-body .src-date { color: var(--subtext); }
+  .src-body .src-bias { color: var(--red); font-size: 11px; }
+
+  /* ── LINK BOX ── */
+  .link-box { border: 1px dashed var(--gold); padding: 16px 18px; background: #FDF6E3; margin: 24px 0; font-size: 13px; }
+  .link-box .lb-label { font-size: 10px; text-transform: uppercase; letter-spacing: 1px; color: var(--gold); margin-bottom: 8px; }
+
+  /* ── CLOSING VERSE ── */
+  .closing-verse {
+    text-align: center;
+    padding: 48px 32px;
+    border-top: 1px solid var(--border);
+    margin-top: 40px;
+  }
+  .closing-verse .cv-placeholder {
+    font-size: 15px;
+    font-style: italic;
+    color: var(--gold);
+    line-height: 2;
+    letter-spacing: 0.5px;
+    border: 1px dashed var(--gold-light);
+    display: inline-block;
+    padding: 20px 36px;
+    background: #FDF6E3;
+  }
+  .closing-verse .cv-text {
+    font-size: 15px;
+    font-style: italic;
+    color: var(--gold);
+    line-height: 2;
+    letter-spacing: 0.5px;
+    display: inline-block;
+    max-width: 760px;
+    text-align: left;
+  }
+  .closing-verse .cv-attr { font-size: 11px; color: #aaa; margin-top: 12px; letter-spacing: 1px; }
+
+  /* ── FOOTER ── */
+  footer { border-top: 1px solid var(--border); padding: 32px 40px; text-align: center; }
+  .footer-slogan { font-style: italic; color: var(--gold-light); font-size: 13px; margin-bottom: 10px; }
+  .footer-meta { font-size: 11px; color: #aaa; }
+
+  /* ── BIAS TAG ── */
+  .bias { display: inline-block; font-size: 10px; border: 1px solid currentColor; padding: 1px 5px; border-radius: 2px; margin-left: 4px; vertical-align: middle; }
+  .bias-r { color: #c0392b; }
+  .bias-l { color: #2980b9; }
+  .bias-n { color: #27ae60; }
+</style>
+</head>
+<body>
+
+<!-- ══ HEADER ══ -->
+<header>
+  <div class="inst-label">늘푸른바다연구소 · 국가분석 시리즈 · 2026-12-03</div>
+  <h1>트럼프 2기 레임덕 관찰보고서<br>
+      <span style="font-size:16px;color:#aaa;">— 조기 발현, 몽황 구조, 기생 권력의 측정 —</span>
+  </h1>
+  <div class="header-meta">
+    <span>저자: 淸海 (김기섭)</span>
+    <span>기관: 늘푸른바다연구소</span>
+    <span>상태: Draft v3 — 청해 검토 대기</span>
+    <span>작성일: 2026-12-03</span>
+  </div>
+  <div style="margin-top:12px;">
+    <span class="tag">Λ¹² 프레임워크</span>
+    <span class="tag">레임덕 조기발현</span>
+    <span class="tag tag-red">봉기지수 UI ↑</span>
+    <span class="tag tag-gold">PPI 연계 예정</span>
+    <span class="tag">중간선거 이후 공개</span>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- ══════════════════════════════════════════════
+       VERDICT LEAD — 서두 결론
+  ══════════════════════════════════════════════ -->
+  <div class="verdict-lead">
+    <div class="vl-label">관찰 판정 — 결론 선제 제시</div>
+    <div class="vl-title">
+      트럼프 2기는 레임덕이다.<br>
+      조기 발현이다. 그리고 구조적이다.
+    </div>
+    <p style="color:#ccc;font-size:13.5px;line-height:1.8;margin-bottom:0;">
+      지지율 취임 47% → 현재 31% (Reuters/Ipsos, 2026.10). 행정명령 204건으로 의회를 우회했으나 현실 피드백은 차단되었다.
+      이란전(2026.02.28~) 8개월, 반복적 미집행 마감, 헤그세스 여당 내 탄핵 발의(2026.11.09).
+      Λ¹² 프레임워크로 측정한 결과, 미국은 현재 <strong style="color:var(--gold-light);">수축존속(RC) 경로</strong> — 체제 붕괴 없는 수축 존속 단계에 진입했다.
+    </p>
+    <div class="vl-grid">
+      <div class="vl-item">
+        <div class="vi-val red">31%</div>
+        <div class="vi-label">현재 지지율 (역대 최저)</div>
+      </div>
+      <div class="vl-item">
+        <div class="vi-val red">−16%p</div>
+        <div class="vi-label">취임 대비 하락폭</div>
+      </div>
+      <div class="vl-item">
+        <div class="vi-val">204건</div>
+        <div class="vi-label">행정명령 (역대 최다)</div>
+      </div>
+      <div class="vl-item">
+        <div class="vi-val red">8개월</div>
+        <div class="vi-label">미·이란 전쟁 지속</div>
+      </div>
+    </div>
+    <div class="vl-path">
+      <strong style="color:var(--gold-light);">Λ¹² 경로 판정:</strong> WD (수축존속) — 수축 존속.
+      UI 상승 조건 충족, 그러나 군·경찰 이탈 없이 P*(임계점 0.446) 미달. 헌정 형식 유지 하 실질 작동 약화.
+    </div>
+  </div>
+
+  <!-- NOTICE -->
+  <div class="notice-box">
+    <strong>게시 조건:</strong> 2026년 11월 미국 중간선거 이후 공개 가능하다는 청해의 판단 하에 작성.
+    분석 대상: 2025.01.20(취임) ~ 2026.11(중간선거 직후).
+    모든 수치는 명기된 출처 기준. 편향 매체는 별도 표기.
+  </div>
+
+  <!-- ══════════════════════════════════════════════
+       §01 — 지지율 시계열
+  ══════════════════════════════════════════════ -->
+  <div class="section">
+    <div class="section-title">§01 · 지지율 시계열 — 레임덕 궤적의 실증</div>
+    <h2>취임 47% → 역대 최저 31%: 20개월 하락 궤적</h2>
+
+    <div class="chart-box">
+      <div class="chart-title">트럼프 2기 지지율 시계열 (Reuters/Ipsos 기준, 주요 조사 보완)</div>
+      <svg viewBox="0 0 820 280" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;">
+        <defs>
+          <linearGradient id="ag" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#5E9186" stop-opacity="0.3"/>
+            <stop offset="100%" stop-color="#5E9186" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <line x1="60" y1="20" x2="60" y2="240" stroke="#DDD8CE" stroke-width="1"/>
+        <line x1="60" y1="240" x2="800" y2="240" stroke="#DDD8CE" stroke-width="1"/>
+        <text x="52" y="43" text-anchor="end" fill="#999" font-size="10">60%</text>
+        <line x1="60" y1="40" x2="800" y2="40" stroke="#EEE" stroke-width="1" stroke-dasharray="3,3"/>
+        <text x="52" y="93" text-anchor="end" fill="#999" font-size="10">50%</text>
+        <line x1="60" y1="90" x2="800" y2="90" stroke="#EEE" stroke-width="1" stroke-dasharray="3,3"/>
+        <text x="52" y="143" text-anchor="end" fill="#999" font-size="10">40%</text>
+        <line x1="60" y1="140" x2="800" y2="140" stroke="#EEE" stroke-width="1" stroke-dasharray="3,3"/>
+        <text x="52" y="193" text-anchor="end" fill="#999" font-size="10">30%</text>
+        <line x1="60" y1="190" x2="800" y2="190" stroke="#EEE" stroke-width="1" stroke-dasharray="3,3"/>
+        <text x="52" y="243" text-anchor="end" fill="#999" font-size="10">20%</text>
+        <line x1="649" y1="20" x2="649" y2="240" stroke="#C0392B" stroke-width="1" stroke-dasharray="4,3"/>
+        <text x="651" y="30" fill="#C0392B" font-size="9">이란전 개전</text>
+        <text x="651" y="40" fill="#C0392B" font-size="9">2026.02.28</text>
+        <line x1="795" y1="20" x2="795" y2="240" stroke="#B8850E" stroke-width="1" stroke-dasharray="4,3"/>
+        <polygon points="60,90 109,40 158,90 257,140 355,150 404,140 453,140 502,160 551,140 600,140 649,160 698,170 747,180 772,165 787,180 800,185 800,240 60,240" fill="url(#ag)"/>
+        <polyline points="60,90 109,40 158,90 257,140 355,150 404,140 453,140 502,160 551,140 600,140 649,160 698,170 747,180 772,165 787,180 800,185" fill="none" stroke="#5E9186" stroke-width="2.5"/>
+        <circle cx="60" cy="90" r="4" fill="#5E9186"/>
+        <circle cx="109" cy="40" r="4" fill="#5E9186"/>
+        <circle cx="158" cy="90" r="4" fill="#5E9186"/>
+        <circle cx="257" cy="140" r="4" fill="#5E9186"/>
+        <circle cx="355" cy="150" r="4" fill="#5E9186"/>
+        <circle cx="404" cy="140" r="4" fill="#5E9186"/>
+        <circle cx="453" cy="140" r="4" fill="#5E9186"/>
+        <circle cx="502" cy="160" r="4" fill="#B8850E"/>
+        <circle cx="551" cy="140" r="4" fill="#5E9186"/>
+        <circle cx="600" cy="140" r="4" fill="#5E9186"/>
+        <circle cx="649" cy="160" r="4" fill="#B8850E"/>
+        <circle cx="698" cy="170" r="4" fill="#C0392B"/>
+        <circle cx="747" cy="180" r="4" fill="#C0392B"/>
+        <circle cx="772" cy="165" r="4" fill="#C0392B"/>
+        <circle cx="787" cy="180" r="4" fill="#C0392B"/>
+        <circle cx="800" cy="185" r="4" fill="#C0392B"/>
+        <text x="60" y="84" fill="#2A3D35" font-size="10" text-anchor="middle">47%</text>
+        <text x="109" y="34" fill="#2A3D35" font-size="10" text-anchor="middle">54%</text>
+        <text x="802" y="180" fill="#C0392B" font-size="10" text-anchor="start">31%</text>
+        <text x="747" y="175" fill="#C0392B" font-size="10" text-anchor="middle">34%</text>
+        <text x="698" y="165" fill="#C0392B" font-size="10" text-anchor="middle">36%</text>
+        <text x="60" y="255" fill="#999" font-size="9" text-anchor="middle">취임</text>
+        <text x="158" y="255" fill="#999" font-size="9" text-anchor="middle">2025.02</text>
+        <text x="355" y="255" fill="#999" font-size="9" text-anchor="middle">2025.08</text>
+        <text x="551" y="255" fill="#999" font-size="9" text-anchor="middle">2025.12</text>
+        <text x="747" y="255" fill="#999" font-size="9" text-anchor="middle">2026.04</text>
+        <text x="800" y="255" fill="#999" font-size="9" text-anchor="middle">2026.10</text>
+        <rect x="62" y="265" width="12" height="3" fill="#5E9186"/>
+        <text x="78" y="270" fill="#666" font-size="9">지지율 (Reuters/Ipsos 기준)</text>
+        <line x1="200" y1="267" x2="212" y2="267" stroke="#C0392B" stroke-width="1" stroke-dasharray="3,2"/>
+        <text x="216" y="270" fill="#666" font-size="9">이란전 개전 (2026.02.28)</text>
+      </svg>
+    </div>
+
+    <table>
+      <thead>
+        <tr><th>조사 시점</th><th>지지율</th><th>불지지율</th><th>출처 기관</th><th>비고</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>2025.01.20–21 (취임일)</td><td>47%</td><td>41%</td><td class="source-org">Reuters/Ipsos</td><td class="note">취임 직후 최초 조사</td></tr>
+        <tr><td>2025.01.22</td><td>54%</td><td>—</td><td class="source-org">Ballotpedia avg</td><td class="note">2기 역대 최고점</td></tr>
+        <tr><td>2025.02 (이민 이슈)</td><td>50%</td><td>—</td><td class="source-org">Reuters/Ipsos</td><td class="note">이민 단속 초기 지지</td></tr>
+        <tr><td>2025.08.13–18</td><td>40%</td><td>54%</td><td class="source-org">Reuters/Ipsos</td><td class="note">첫 40%대 하락</td></tr>
+        <tr><td>2025.11.14–17</td><td class="low">38%</td><td>60%</td><td class="source-org">Reuters/Ipsos</td><td class="note">당시 최저치 타이</td></tr>
+        <tr><td>2026.01.29</td><td>37%</td><td>61%</td><td class="source-org">Pew Research Center</td><td class="note">취임 1년 Pew 조사</td></tr>
+        <tr><td>2026.03.24</td><td class="low">36%</td><td>—</td><td class="source-org">Reuters/Ipsos</td><td class="note">이란전 반발 급락; 당시 최저</td></tr>
+        <tr><td>2026.04 (Pew)</td><td class="low">34%</td><td>61%</td><td class="source-org">Pew Research Center</td><td class="note">단일 조사 2기 최저치</td></tr>
+        <tr><td>2026.07.24–26</td><td>37%</td><td>61%</td><td class="source-org">Reuters/Ipsos</td><td class="note">순지지 −24pt</td></tr>
+        <tr><td>2026.09</td><td class="low">32%</td><td>—</td><td class="source-org">Reuters/Ipsos</td><td class="note">역대 최저 (당시)</td></tr>
+        <tr><td>2026.10</td><td class="low">31%</td><td>—</td><td class="source-org">Reuters/Ipsos</td><td class="note">역대 최저 갱신 (정치 경력 통틀어)</td></tr>
+        <tr><td>2026.11 (중간선거 후)</td><td>32%</td><td>—</td><td class="source-org">Reuters/Ipsos</td><td class="note">중간선거 직후 소폭 반등</td></tr>
+      </tbody>
+    </table>
+
+    <!-- 이합집단 추론 박스 -->
+    <div class="analysis-grid" style="margin-top:24px;">
+      <div class="analysis-card" style="grid-column:1/-1;">
+        <div class="label">추론 — 지지율 등락의 구조: 고정층인가, 수혜층인가</div>
+        <p style="margin-bottom:12px;">
+          데이터가 보여주는 것은 단일 고정층이 아니다.
+          31~34% 구간만이 절대 고정층 하한이고, 나머지 변동폭(31→54%)은 수혜 기대와 실현 여부에 따라 움직이는 이합집단의 합산이다.
+        </p>
+        <table style="margin-bottom:0;">
+          <thead>
+            <tr><th>집단</th><th>수혜 내용</th><th>지지율 반응 패턴</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>복음주의·종교우파</td><td>DEI 폐지, 낙태 판사 임명</td><td class="note"><strong>고정형</strong> — 비경제적 가치 기반, 이탈 없음</td></tr>
+            <tr><td>제조업·러스트벨트</td><td>관세, 리쇼어링 기대</td><td class="note"><strong>조건부형</strong> — 수혜 미실현 시 이탈. 2025.08 하락의 주요 집단</td></tr>
+            <tr><td>에너지 소비 중산층</td><td>화석연료 규제 완화 기대</td><td class="note"><strong>단기 반응형</strong> — 이란전 에너지 가격 역풍으로 역이탈. 2026.03~04 급락의 주요 원인</td></tr>
+            <tr><td>실리콘밸리(DOGE 연계)</td><td>AI 규제 철폐, 민간 계약 확대</td><td class="note"><strong>엘리트 고정형</strong> — 소수 고자산층, 지지율 조사 모집단 외곽에 위치</td></tr>
+          </tbody>
+        </table>
+        <p style="margin-top:12px;margin-bottom:0;font-size:13px;color:var(--subtext);">
+          취임 직후 54% 고점은 고정층 + 수혜 기대층의 중첩 구간이다.
+          이란전(2026.02.28) 개전 이후 에너지 비용 급등이 에너지 소비 민감층을 역이탈시키면서 2026.03~04 급락이 발생했다.
+          수혜가 현실화되지 않을 때마다 조건부 지지층이 순차 이탈한 것 — 이것이 지지율이 "왔다갔다"처럼 보이는 구조적 이유다.
+          이 집단별 가중치는 PPI(권력기생지수) 세션에서 정량화 예정이다.
+        </p>
+      </div>
+    </div>
+
+    <!-- Λ¹² 대입 -->
+    <div class="lambda-box">
+      <div class="lb-label">Λ¹² 국가분석 대입 — §01</div>
+      <div class="lb-row"><span class="lb-key">지표</span><span class="lb-val">L_elite (엘리트 결속 지수)</span></div>
+      <div class="lb-row"><span class="lb-key">측정값</span><span class="lb-val warn">지지율 31% = 집권당 핵심 지지층만 남은 상태. 무당파·중도 이탈 완료. L_elite 균열 임박 신호.</span></div>
+      <div class="lb-row"><span class="lb-key">경로 연동</span><span class="lb-val">지지율 하락 → C_internal 역설 강화 → 피드백 차단 가속 → 레임덕 심화 순환구조 확인.</span></div>
+      <div class="lb-row"><span class="lb-key">판정</span><span class="lb-val warn">취임 후 20개월 만에 −16%p. 이란전(2026.02.28) 개전 직후 하락 가속이 구조적 원인임을 데이터가 지지한다.</span></div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════
+       §02 — 행정명령·관세·이란전 타임라인
+  ══════════════════════════════════════════════ -->
+  <div class="section">
+    <div class="section-title">§02 · 주요 정책 행동 타임라인 — 행정명령·관세·이란전</div>
+    <h2>의회 우회, 반복된 선언, 연장된 전쟁</h2>
+
+    <h3>A. 행정명령 규모 — 역대 최다 기록</h3>
+    <table>
+      <thead><tr><th>기준 시점</th><th>EO 수</th><th>포고령</th><th>메모</th><th>출처</th></tr></thead>
+      <tbody>
+        <tr><td>취임 100일 (2025.04.29)</td><td>143건</td><td>41건</td><td>42건</td><td class="source-org">Bloomberg / American Presidency Project</td></tr>
+        <tr><td>2025.09.16 기준</td><td>204건</td><td>85건</td><td>50건</td><td class="source-org">Ballotpedia</td></tr>
+        <tr><td>2025년 전체 (EO 14147~14297)</td><td>151건</td><td>—</td><td>—</td><td class="source-org">Federal Register</td></tr>
+      </tbody>
+    </table>
+
+    <h3>B. 관세 전쟁 타임라인 (2025.02 ~ )</h3>
+    <ul class="timeline">
+      <li>
+        <span class="tl-date">2025.02.01</span>
+        <div class="tl-ev">멕시코·중국·캐나다 3국 관세 동시 발동 EO 서명. 캐나다·멕시코 25%, 중국 10% 추가 관세.
+        <span class="tl-src">출처: The Guardian / AOL News, 2025.04 "141 executive orders"</span></div>
+      </li>
+      <li>
+        <span class="tl-date">2025.04.02</span>
+        <div class="tl-ev"><strong>"해방의 날"(Liberation Day)</strong> — 상호관세(Reciprocal Tariffs) 선포 EO. "2025년 4월 2일은 미국 산업이 부활한 날로 영원히 기억될 것."
+        <span class="tl-src">출처: The Guardian, 2025.04 / PwC "America in Motion" 타임라인</span></div>
+      </li>
+      <li>
+        <span class="tl-date">2025.07.07</span>
+        <div class="tl-ev">상호관세 7월 9일 마감 → 8월 1일로 연장 EO 서명.
+        <span class="tl-src">출처: PwC "America in Motion — Key dates", July 7 항목</span></div>
+      </li>
+      <li>
+        <span class="tl-date">2025.08.11</span>
+        <div class="tl-ev">중국 고율관세 90일 추가 연장 EO 서명.
+        <span class="tl-src">출처: PwC "America in Motion — Key dates", August 11 항목</span></div>
+      </li>
+    </ul>
+
+    <h3>C. 미·이란 전쟁 — Operation Epic Fury (2026.02.28 ~ )</h3>
+    <ul class="timeline">
+      <li>
+        <span class="tl-date">2026.02.28</span>
+        <div class="tl-ev"><strong>미·이스라엘 공동 이란 공습 개시 — Operation Epic Fury.</strong> 최고지도자 하메네이 사망. 미·이스라엘, 핵·군사 시설 집중 타격.
+        <span class="tl-src">출처: Business Standard, 2026.11.10 / Jewish Virtual Library / ABC News "Inside the first 48 hours"</span></div>
+      </li>
+      <li>
+        <span class="tl-date">2026.03.02</span>
+        <div class="tl-ev">트럼프 "4~5주면 끝난다"고 예고. 이후 반복적으로 번복됨.
+        <span class="tl-src">출처: ABC News / PolitiFact "Trump-Hegseth Iran war timeline", 2026.03.30</span></div>
+      </li>
+      <li>
+        <span class="tl-date">2026.03.24</span>
+        <div class="tl-ev"><strong>지지율 36% — 이란전 반발로 역대 최저 (당시).</strong> 취임 대비 −11%p.
+        <span class="tl-src">출처: Forbes / Reuters/Ipsos</span></div>
+      </li>
+      <li>
+        <span class="tl-date">2026.04.02 → 04.05 → 04.07</span>
+        <div class="tl-ev">이란에 반복적으로 협상 마감 시한 제시. 모두 지켜지지 않음 — 미집행 마감 패턴 반복 확인.
+        <span class="tl-src">출처: ABC News "Trump's timeline for attacking Iran's critical infrastructure keeps shifting", 2026.04.07</span></div>
+      </li>
+      <li>
+        <span class="tl-date">2026.05 (Project Freedom)</span>
+        <div class="tl-ev">호르무즈 해협 선박 호위 작전 "Project Freedom" 발표. 에너지 위기 가중.
+        <span class="tl-src">출처: ABC News "4 phases of the Iran war", 2026.05.07</span></div>
+      </li>
+      <li>
+        <span class="tl-date">2026.11.10</span>
+        <div class="tl-ev">트럼프, "이란전은 군사적으로 사실상 종료"(effectively over) 선언. 전쟁 기간 약 8개월.
+        <span class="tl-src">출처: Business Standard, 2026.11.10</span></div>
+      </li>
+    </ul>
+
+    <!-- Λ¹² 대입 -->
+    <div class="lambda-box">
+      <div class="lb-label">Λ¹² 국가분석 대입 — §02</div>
+      <div class="lb-row"><span class="lb-key">지표</span><span class="lb-val">C_internal (내부 결속도) + E_A2 (경제 불평등 지수)</span></div>
+      <div class="lb-row"><span class="lb-key">행정명령</span><span class="lb-val warn">EO 204건 = 의회 우회 의존도 역대 최고. C_internal 높을수록 피드백 차단 → 레임덕 가속의 역설적 순환.</span></div>
+      <div class="lb-row"><span class="lb-key">관세 전쟁</span><span class="lb-val mid">반복된 연장과 번복 = 행정 권위 소진 측정 지표. 선언 → 미집행 → 재선언 패턴이 3회 이상 반복.</span></div>
+      <div class="lb-row"><span class="lb-key">이란전</span><span class="lb-val warn">호르무즈 에너지 위기 → 유가 급등 → E_A2 가중 → UI(봉기지수) 상승 경로 측정 완료.</span></div>
+      <div class="lb-row"><span class="lb-key">판정</span><span class="lb-val warn">"4~5주면 끝난다" → 8개월 지속. 반복 미집행 마감은 행정 신뢰 임계점 접근의 정량 신호다.</span></div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════
+       §03 — 헤그세스 타임라인
+  ══════════════════════════════════════════════ -->
+  <div class="section">
+    <div class="section-title">§03 · 헤그세스 타임라인 — 충성 인사의 국방부 점령</div>
+    <h2>51대 50 가결에서 여당 내 탄핵 발의까지</h2>
+
+    <ul class="timeline">
+      <li>
+        <span class="tl-date">2017</span>
+        <div class="tl-ev">성폭행 혐의 사건 발생. 피해자 경찰 신고. FBI 추후 배경조사에서 피해자 인터뷰 미실시.
+        <span class="tl-src">출처: ABC News / Good Morning America "FBI did not interview woman who accused Pete Hegseth of sexual assault in 2017"</span></div>
+      </li>
+      <li>
+        <span class="tl-date">2024.11.29</span>
+        <div class="tl-ev">NYT 보도: 헤그세스 모친 패널로프(2018.04.30 작성 이메일)가 아들에게 여성 학대 비난 이메일 보낸 사실 공개.
+        <span class="tl-src">출처: WRAL "Timeline" / New York Times, 2024.11.29</span></div>
+      </li>
+      <li>
+        <span class="tl-date">2025.01.14</span>
+        <div class="tl-ev">상원 군사위 인준 청문회. 성폭행·과음·재정 비리 의혹 집중 추궁.
+        <span class="tl-src">출처: ABC News / Good Morning America "Hegseth grilled about sexual misconduct allegations", 2025.01.14</span></div>
+      </li>
+      <li>
+        <span class="tl-date">2025.01.24</span>
+        <div class="tl-ev"><strong>상원 51대 50 — 부통령 JD 밴스 캐스팅 보트로 가결.</strong> 역대 국방장관 최박빙 인준.
+        <span class="tl-src">출처: KRDO / CNN "Pete Hegseth Fast Facts", 2026.11.09</span></div>
+      </li>
+      <li>
+        <span class="tl-date">2025.01.25</span>
+        <div class="tl-ev">제29대 미국 국방장관 취임 선서.
+        <span class="tl-src">출처: KRDO / CNN "Pete Hegseth Fast Facts"</span></div>
+      </li>
+      <li>
+        <span class="tl-date">2025.12.03</span>
+        <div class="tl-ev">카리브해 "마약 보트" 2차 타격 사건 IG 보고서 의회 제출. 헤그세스 "2차 타격 보지 못했다" 해명.
+        <span class="tl-src">출처: ABC7 / ABC13 "Pete Hegseth faces deepening scrutiny from Congress over boat strikes", 2025.12.03</span></div>
+      </li>
+      <li>
+        <span class="tl-date">2026.02.12</span>
+        <div class="tl-ev">연방 판사, 헤그세스의 부하 처벌 시도 위헌 판결 — 보복성 행위로 규정.
+        <span class="tl-src">출처: KRDO / CNN "Pete Hegseth Fast Facts"</span></div>
+      </li>
+      <li>
+        <span class="tl-date">2026.04.29–30</span>
+        <div class="tl-ev">하·상원 증언에서 "2024년 선거에 군 병력이 투표소에 배치됐다"는 허위 주장 반복. 사실 무근.
+        <span class="tl-src">출처: KRDO / CNN "Pete Hegseth Fast Facts"</span></div>
+      </li>
+      <li>
+        <span class="tl-date">2026.11.09</span>
+        <div class="tl-ev"><strong>공화당 토마스 매시(Thomas Massie) 의원, 헤그세스 탄핵 발의.</strong> 중간선거 직후. 여당 내부 반란 신호.
+        <span class="tl-src">출처: KRDO / CNN "Pete Hegseth Fast Facts", 2026.11.09</span></div>
+      </li>
+    </ul>
+
+    <!-- Λ¹² 대입 -->
+    <div class="lambda-box">
+      <div class="lb-label">Λ¹² 국가분석 대입 — §03</div>
+      <div class="lb-row"><span class="lb-key">지표</span><span class="lb-val">L_elite (엘리트 결속 지수) — 충성 군주형 하위 분류</span></div>
+      <div class="lb-row"><span class="lb-key">선발 기준</span><span class="lb-val warn">역량(Competence) 낮음 / 충성(Loyalty) 높음 / 위기 대응력 낮음 — 헤그세스는 충성 군주형으로 분류.</span></div>
+      <div class="lb-row"><span class="lb-key">51:50 가결</span><span class="lb-val mid">의회가 선택한 것이 아니라 부통령이 최종 결정한 것. L_elite 균열의 최초 측정 가능 신호.</span></div>
+      <div class="lb-row"><span class="lb-key">여당 탄핵 발의</span><span class="lb-val warn">2026.11.09 공화당 매시 의원 발의 = L_elite 내부 균열 임계값 돌파 확인.</span></div>
+      <div class="lb-row"><span class="lb-key">판정</span><span class="lb-val warn">레임덕 가속 국면에서 충성 인사 고수 → 위기 대응력 소실 → L_elite 균열 → UI 상승의 연쇄 측정 완료.</span></div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════
+       §04 — 레임덕 조기 발현 구조
+  ══════════════════════════════════════════════ -->
+  <div class="section">
+    <div class="section-title">§04 · 레임덕 조기 발현 — C_internal 역설과 몽황 구조</div>
+    <h2>피드백이 차단될 때 권력자는 황제가 된다</h2>
+
+    <div class="formula-box">
+      <div>UI(t) = F(t) − SE(t)</div>
+      <div class="comment">※ UI: 봉기 지수 (Uprising Index) — 현재 불만 추동력 F(t)와 국가 역량 SE(t)의 차분</div>
+      <br>
+      <div>C_internal = 내부 결속도</div>
+      <div class="comment">※ 트럼프 2기 역설: C_internal이 높을수록 현실 피드백이 차단되어 레임덕이 가속됨</div>
+      <br>
+      <div>L_elite = 엘리트 결속 지수 (지배 엘리트 집단의 내부 균열 정도)</div>
+      <div class="comment">※ 헤그세스 탄핵 발의(2026.11)는 L_elite 균열의 측정 가능한 신호</div>
+    </div>
+
+    <p>청해는 이 현상을 <strong>'몽황(夢皇)'</strong>으로 명명했다. 연출된 현실 속에서 황제라는 인식이 강화되는 구조다. 외부에서 보이는 것과 본인이 경험하는 것 사이의 괴리가 극대화된 상태 — 이것이 트럼프 2기 레임덕의 구조적 본질이다.</p>
+
+    <table>
+      <thead><tr><th>몽황 패턴</th><th>트럼프 2기 사례</th><th>Λ¹² 측정 지표</th></tr></thead>
+      <tbody>
+        <tr><td>선택적 현실 수용</td><td>Rasmussen만 인용(보수 성향, 5~8%p 고평가)</td><td>Rasmussen vs Reuters/Ipsos 괴리값</td></tr>
+        <tr><td>반복 선언·미이행</td><td>이란전 마감 반복 번복(4~5회)</td><td>미집행 마감 횟수 ≥3</td></tr>
+        <tr><td>충성 인사 고수</td><td>51:50 가결에도 헤그세스 유임</td><td>인사 번복률 → 0</td></tr>
+        <tr><td>의회 우회 의존</td><td>EO 204건(100일 143건)</td><td>EO/입법 비율 역대 최고</td></tr>
+      </tbody>
+    </table>
+
+    <!-- Λ¹² 대입 -->
+    <div class="lambda-box">
+      <div class="lb-label">Λ¹² 국가분석 대입 — §04</div>
+      <div class="lb-row"><span class="lb-key">지표</span><span class="lb-val">C_internal 역설 + BSLI (기초사회생활지수) 연동</span></div>
+      <div class="lb-row"><span class="lb-key">피드백 차단</span><span class="lb-val warn">DOGE 구조조정·충성 인사 배치 → 반론 경로 소멸 → 황제 인식 강화. C_internal 상승이 레임덕을 오히려 가속시키는 역설.</span></div>
+      <div class="lb-row"><span class="lb-key">몽황 구조</span><span class="lb-val mid">선택적 여론 수용(Rasmussen 편식) → 현실 괴리 → 행정 오판(이란전 "4주" 발언) 반복.</span></div>
+      <div class="lb-row"><span class="lb-key">판정</span><span class="lb-val warn">몽황은 주관적 느낌이 아니라 측정 가능한 구조다. 미집행 마감 횟수, 인사 번복률, 편향 여론 의존도가 모두 정량화 가능하다.</span></div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════
+       §05 — 기생 구조
+  ══════════════════════════════════════════════ -->
+  <div class="section">
+    <div class="section-title">§05 · 권력 기생 구조 — 이익집단이 대통령을 사용하는 방식</div>
+    <h2>트럼프는 플랫폼이다. 각 집단은 그 위에서 자신의 의제를 실행한다</h2>
+
+    <p>트럼프 2기는 단일 지도자의 프로젝트가 아니다. 분열된 미국 내 복수의 이익집단이 트럼프라는 공유 플랫폼을 사용하는 기생 구조다. 각 집단은 트럼프를 통해 자신의 의제를 실현하고 있으며, 이는 트럼프 개인의 의지와 반드시 일치하지 않는다.</p>
+
+    <div class="analysis-grid">
+      <div class="analysis-card">
+        <div class="label">Project 2025 / Heritage Foundation</div>
+        <p>900명 훈련·2,000페이지 매뉴얼로 2024년 이전부터 사전 설계. 행정 국가 해체(Administrative State)를 목표로 한 집단 작전. EO 패턴이 매뉴얼과 일치.</p>
+      </div>
+      <div class="analysis-card">
+        <div class="label">실리콘밸리 테크 블록 (DOGE)</div>
+        <p>일론 머스크 주도. AI 규제 철폐·정부 디지털화 의제 추진. 연방 공무원 감축을 통한 민간 계약 확대 구조.</p>
+      </div>
+      <div class="analysis-card">
+        <div class="label">복음주의·종교 우파</div>
+        <p>낙태·성별·교육 의제. 헤그세스의 군 DEI 폐지·백신 의무 폐지 등이 이 집단의 의제를 반영.</p>
+      </div>
+      <div class="analysis-card">
+        <div class="label">이스라엘 강경 로비</div>
+        <p>이란전(2026.02.28) 개전은 네타냐후의 수개월 압박 결과. 외교안보 의제에서 이스라엘 로비의 의제가 미국 대통령 결정보다 선행했음이 복수 보도로 확인.</p>
+      </div>
+    </div>
+
+    <!-- Λ¹² 대입 -->
+    <div class="lambda-box">
+      <div class="lb-label">Λ¹² 국가분석 대입 — §05</div>
+      <div class="lb-row"><span class="lb-key">지표</span><span class="lb-val">PPI 연계 — 권력기생지수 (Power Parasitism Index)</span></div>
+      <div class="lb-row"><span class="lb-key">기생 메커니즘</span><span class="lb-val warn">레임덕 가속 → 각 이익집단이 잔존 권력 소진 전에 의제를 쏟아내는 행동 패턴. EO 집중 발동의 구조적 설명.</span></div>
+      <div class="lb-row"><span class="lb-key">분열 효과</span><span class="lb-val mid">각 집단의 의제가 충돌할 때 트럼프는 중재자가 아니라 피해자가 된다. 기생 구조의 종착점은 플랫폼 소진이다.</span></div>
+      <div class="lb-row"><span class="lb-key">PPI 연계</span><span class="lb-val">PPI 세션에서 정량화 예정. 청해 검토 후 결정.</span></div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════
+       §06 — 봉기 경로 판정
+  ══════════════════════════════════════════════ -->
+  <div class="section">
+    <div class="section-title">§06 · 봉기 경로 최종 판정 — Λ¹² 3분류</div>
+    <h2>미국은 지금 어디에 있는가</h2>
+
+    <div class="pathway-grid">
+      <div class="pathway-card active">
+        <div class="p-code">RC ✓</div>
+        <div class="p-name">수축존속 (Residual Contraction)</div>
+        <div class="p-desc">체제는 붕괴하지 않고 수축하여 존속. 민주주의 제도는 형식적으로 유지되나 실질 작동은 약화. <strong>현재 판정 경로.</strong></div>
+      </div>
+      <div class="pathway-card">
+        <div class="p-code">RT</div>
+        <div class="p-name">붕괴 후 재편 (Supernova)</div>
+        <div class="p-desc">격변 후 새로운 질서 형성. 헌정 위기·쿠데타·내전 수준의 충격 필요. 현재 조건 미충족.</div>
+      </div>
+      <div class="pathway-card">
+        <div class="p-code">PT</div>
+        <div class="p-name">패권 이전 (Black Hole)</div>
+        <div class="p-desc">미국 패권의 타 세력 이전. 이란전 에너지 위기가 가속 변수이나 단기 실현 가능성 낮음.</div>
+      </div>
+    </div>
+
+    <p><strong>판정 근거:</strong> 지지율 31%, 중간선거 패배, 여당 내 탄핵 발의(2026.11.09), 연방 법원 위헌 판결 누적 → UI 상승 조건은 충족되나 군·경찰 이탈 없이 체제 붕괴 임계점(P*=0.446) 미달. 수축존속 경로 유지.</p>
+
+    <!-- 거부권 패턴 블록 -->
+    <div class="lambda-box" style="margin-top:1.4rem;">
+      <div class="lb-label" style="color:var(--gold-light);">거부권 역압(逆壓) 패턴 — RC-B 하위 경로</div>
+      <div class="lb-row">
+        <span class="lb-key">트럼프 직접 발언</span>
+        <span class="lb-val warn">"I have the ultimate power — it's called 'veto.'" (CBS News, 2026.11.03) · Truth Social: "VETO" (중간선거 직후) · "거부권으로 몇 달 버티면 협상하러 온다" — 레임덕 돌파 수단으로 거부권을 공개 선언.</span>
+      </div>
+      <div class="lb-row">
+        <span class="lb-key">확인된 거부권 행사</span>
+        <span class="lb-val mid">2건 (2025.12.29) — H.R.131 콜로라도 식수 송수관법, H.R.504 미코수키 부족 토지법. 양원 만장일치 초당적 통과 법안에 보복성 거부. 하원 무효화 표결 2026.01.08 — 각각 248-177 / 236-188 — 2/3 가결선 미달, 거부권 유지.</span>
+      </div>
+      <div class="lb-row">
+        <span class="lb-key">확장 패턴</span>
+        <span class="lb-val warn">주택법안(bipartisan, 무효화선 초과 지지) 서명 거부 (2026.06) — 거부 대상이 지역 인프라에서 전국 민생 영역으로 확대 중.</span>
+      </div>
+      <div class="lb-row">
+        <span class="lb-key">경로 분기 판정</span>
+        <span class="lb-val warn">RC-A (자연 수축형, 권력 분산 이행) → RC-B (거부권 역압형, 입법 교착·협상 강제) 전환 확인. 거부권이 레임덕 돌파 수단으로 의도적 운용되는 구조.</span>
+      </div>
+      <div class="lb-row">
+        <span class="lb-key">T_trigger 도화선 조건</span>
+        <span class="lb-val mid">현재 1~2단계 완료. 의료·주거·실업 등 광범위 민생 직격 법안으로 거부 대상 확대 시 → 공화당 이탈 의원 집단화 → 입법 교착 가시화 → T_trigger 압박 구간 진입. 2027년 상반기 판단 기준.</span>
+      </div>
+    </div>
+
+    <!-- Λ¹² 대입 -->
+    <div class="lambda-box">
+      <div class="lb-label">Λ¹² 국가분석 대입 — §06 종합 측정</div>
+      <div class="lb-row"><span class="lb-key">UI 상태</span><span class="lb-val warn">F(t) 상승 (불만 추동력 증가) / SE(t) 약화 (국가 역량 감소) → UI 양의 방향 확인.</span></div>
+      <div class="lb-row"><span class="lb-key">P* 임계점</span><span class="lb-val mid">0.446 미달. 군·경찰 이탈 신호 없음. 사법부 저항은 확인되나 집행 중단 단계 아님.</span></div>
+      <div class="lb-row"><span class="lb-key">경로</span><span class="lb-val warn">WD — 수축존속. 체제 형식 유지 하 실질 작동력 수축 단계. 헌정 외피는 남아 있다.</span></div>
+      <div class="lb-row"><span class="lb-key">레임덕 확정</span><span class="lb-val warn">조기 발현 확인. 20개월 만에 −16%p, 행정명령 의존, L_elite 균열, 이란전 오판. 구조적 복합 요인.</span></div>
+    </div>
+  </div>
+
+  <!-- PPI 연계 박스 -->
+  <div class="link-box">
+    <div class="lb-label">연계 연구 — 권력기생지수(PPI)</div>
+    <p>본 보고서의 기생 구조 분석(§05)은 별도 세션에서 연구 중인 <strong>권력기생지수(Power Parasitism Index, PPI)</strong>와 연계될 예정이다. 연계 여부는 청해 검토 후 결정.</p>
+  </div>
+
+  <!-- ══════════════════════════════════════════════
+       §07 — 출처
+  ══════════════════════════════════════════════ -->
+  <div class="section">
+    <div class="section-title">§07 · 데이터 출처 — URL · 기관 · 날짜</div>
+
+    <ul class="source-list">
+      <li><div class="src-num">[01]</div><div class="src-body"><div class="src-org">Reuters/Ipsos <span class="bias bias-n">중립</span></div><div class="src-url">https://www.ipsos.com/en-us/reuters-ipsos-core-political</div><div class="src-date">2025.01 ~ 2026.11 (지속 갱신)</div></div></li>
+      <li><div class="src-num">[02]</div><div class="src-body"><div class="src-org">Pew Research Center <span class="bias bias-n">중립</span></div><div class="src-url">https://www.pewresearch.org/?p=350953</div><div class="src-date">2026.07.06–12 조사 / 2026.07 게재</div></div></li>
+      <li><div class="src-num">[03]</div><div class="src-body"><div class="src-org">Ballotpedia <span class="bias bias-n">중립</span></div><div class="src-url">https://news.ballotpedia.org/2026/02/04/trumps-ended-january-with-a-42-approval-rating/</div><div class="src-date">2026.02.04</div></div></li>
+      <li><div class="src-num">[04]</div><div class="src-body"><div class="src-org">Al Jazeera <span class="bias bias-n">중립·중동 시각</span></div><div class="src-url">https://www.aljazeera.com/amp/news/2026/9/21/trumps-approval-rating-hits-record-low-amid-iran-war-economy-fallout</div><div class="src-date">2026.09.21</div></div></li>
+      <li><div class="src-num">[05]</div><div class="src-body"><div class="src-org">Fox4 News <span class="bias bias-r">(보수 성향)</span></div><div class="src-url">https://www.fox4news.com/news/post-midterm-poll-trump-approval-rating.amp</div><div class="src-date">2026.11 (중간선거 직후)</div></div></li>
+      <li><div class="src-num">[06]</div><div class="src-body"><div class="src-org">Bloomberg / American Presidency Project <span class="bias bias-n">중립</span></div><div class="src-url">https://www.bloomberg.com/features/2025-trump-executive-orders-actions/</div><div class="src-date">2025.04 (100일 기준)</div></div></li>
+      <li><div class="src-num">[07]</div><div class="src-body"><div class="src-org">Ballotpedia <span class="bias bias-n">중립</span></div><div class="src-url">https://ballotpedia.org/Donald_Trump%27s_executive_orders_and_actions,_2025-2026</div><div class="src-date">2025.09.16 기준 (지속 갱신)</div></div></li>
+      <li><div class="src-num">[08]</div><div class="src-body"><div class="src-org">PwC "America in Motion" <span class="bias bias-n">중립·기업 시각</span></div><div class="src-url">https://www.pwc.com/us/en/america-in-motion/latest-updates.html</div><div class="src-date">지속 갱신</div></div></li>
+      <li><div class="src-num">[09]</div><div class="src-body"><div class="src-org">Business Standard <span class="bias bias-n">중립</span></div><div class="src-url">https://www.business-standard.com/world-news/trump-says-iran-war-is-effectively-over-how-the-conflict-unfolded-126111000144_1.html</div><div class="src-date">2026.11.10</div></div></li>
+      <li><div class="src-num">[10]</div><div class="src-body"><div class="src-org">PolitiFact <span class="bias bias-l">(중도-진보 팩트체크)</span></div><div class="src-url">https://www.politifact.com/article/2026/mar/30/Trump-Hegseth-Iran-war-timeline/</div><div class="src-date">2026.03.30</div></div></li>
+      <li><div class="src-num">[11]</div><div class="src-body"><div class="src-org">ABC News / Good Morning America <span class="bias bias-l">(중도-진보 성향)</span></div><div class="src-url">https://www.goodmorningamerica.com/news/story/4-phases-iran-war-key-moments-start-epic-132703824</div><div class="src-date">2026.05.07</div></div></li>
+      <li><div class="src-num">[12]</div><div class="src-body"><div class="src-org">Jewish Virtual Library <span class="bias bias-r">(친이스라엘 성향)</span></div><div class="src-url">https://jewishvirtuallibrary.org/history-wing/israeli-history/wars-and-conflicts/the-us-israeli-joint-war-on-iran-operation-epic-fury-and-operation-roaring-lion</div><div class="src-date">2026 (지속 갱신)</div></div></li>
+      <li><div class="src-num">[13]</div><div class="src-body"><div class="src-org">CNN / KRDO <span class="bias bias-l">(중도-진보 성향)</span></div><div class="src-url">https://krdo.com/news/2026/11/09/pete-hegseth-fast-facts</div><div class="src-date">최종 업데이트 2026.11.09</div></div></li>
+      <li><div class="src-num">[14]</div><div class="src-body"><div class="src-org">ABC News / Good Morning America <span class="bias bias-l">(중도-진보 성향)</span></div><div class="src-url">https://www.goodmorningamerica.com/news/story/fbi-interview-woman-accused-pete-hegseth-sexual-assault-117648041</div><div class="src-date">2025.01 (인준 과정 중)</div></div></li>
+      <li><div class="src-num">[15]</div><div class="src-body"><div class="src-org">ABC7 / Associated Press <span class="bias bias-n">중립</span></div><div class="src-url">https://abc7news.com/post/pete-hegseth-faces-deepening-scrutiny-congress-boat-strikes/18246027/</div><div class="src-date">2025.12.03</div></div></li>
+      <li><div class="src-num">[16]</div><div class="src-body"><div class="src-org">Forbes <span class="bias bias-n">중립·경제 시각</span></div><div class="src-url">https://www.forbes.com.au/news/uncategorized/trump-approval-rating-tracker/</div><div class="src-date">2026.03.24 기준</div></div></li>
+      <li><div class="src-num">[17]</div><div class="src-body"><div class="src-org">DLA Piper <span class="bias bias-n">중립·법률 시각</span></div><div class="src-url">https://www.dlapiper.com/en-us/insights/publications/2025/01/trump-executive-orders</div><div class="src-date">최종 업데이트 2026.10.22</div></div></li>
+    </ul>
+    <p style="font-size:12px;color:var(--subtext);margin-top:16px;">※ 편향 표기 기준: AllSides, Ad Fontes Media 평가 및 소유 구조 기반. 데이터 신뢰도 훼손이 아니라 독자의 복수 출처 판단을 위한 것이다.</p>
+  </div>
+
+  <!-- ══════════════════════════════════════════════
+       CLOSING — 마무리 명언 자리 (청해 작성 예정)
+  ══════════════════════════════════════════════ -->
+  <div class="closing-verse">
+    <div class="cv-text">
+      민주주의의 가장 강하고 약한 것이 투표제도이다.<br>
+      민중은 투표로 목소리를 대변하지만 그 힘을 얻은 리더의 성향에 따라 민중은 다시 한번 고통을 받고 반대편으로 움직인다.<br>
+      과거에도 이 패턴은 반복되었다.<br>
+      매체들에 의한 호평으로 인하여 민중의 지지를 얻겠지만, 민생이라는 짐을 짊어질 지도자의 덕목과 자질은 짧은 선거기간으로 검증되기에는 턱없이 부족하다.
+    </div>
+    <div class="cv-attr">淸海 (김기섭) · 늘푸른바다연구소 · 2026</div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p class="footer-slogan">"인류의 경험과 수 많은 훌륭한 데이터들이 모여 은하수와 같은 현명한 빛으로 거듭 나 길 염원하는 마음으로!"</p>
+  <p class="footer-meta">
+    늘푸른바다연구소 · 저자: 淸海 (김기섭) · Draft v3 · 2026-12-03<br>
+    분석 프레임워크: Λ¹² 사회동역학 (SSRN 6632858) · 게시 전 청해 최종 검토 대기
+  </p>
+</footer>
+
+</body>
+</html>
