@@ -4,10 +4,12 @@ import { featuredReportsVisible, featuredStamp } from "@/mocks/home";
 import { nationReports } from "@/mocks/nationReports";
 import { isNew } from "@/lib/isNew";
 import { NewBadge } from "@/components/NewBadge";
+import { localizedHtmlPath, useTranslationManifest } from "@/lib/localizedPath";
 
 export default function FeaturedReports() {
   const { t, i18n } = useTranslation();
   const isKo = i18n.language === "ko";
+  useTranslationManifest();
 
   return (
     <section
@@ -36,12 +38,10 @@ export default function FeaturedReports() {
             const excerpt = isKo ? r.excerpt : (r.excerptEn || r.excerpt);
             const category = isKo ? r.category : (r.categoryEn || r.category);
 
-            return (
-              <Link
-                key={r.id}
-                to={`/reports/${r.id}`}
-                className="block border-b border-foreground-200/40 group cursor-pointer"
-              >
+            // htmlPath가 있으면 상세(/reports/{id})를 거치지 않고 게시된 페이지로 바로 이동
+            const direct = r.htmlPath ? localizedHtmlPath(r.htmlPath, i18n.language) : "";
+            const cardClass = "block border-b border-foreground-200/40 group cursor-pointer";
+            const card = (
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 py-8 md:py-10">
                   {/* Image */}
                   <div className="lg:col-span-3 xl:col-span-2">
@@ -85,6 +85,15 @@ export default function FeaturedReports() {
                     </div>
                   </div>
                 </div>
+            );
+
+            return direct ? (
+              <a key={r.id} href={direct} className={cardClass}>
+                {card}
+              </a>
+            ) : (
+              <Link key={r.id} to={`/reports/${r.id}`} className={cardClass}>
+                {card}
               </Link>
             );
           })}

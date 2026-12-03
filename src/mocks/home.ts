@@ -72,6 +72,8 @@ export type FeaturedReport = {
   excerptEn?: string;
   image: string;
   tone: "light" | "dark";
+  /** 있으면 최신분석 카드가 /reports/{id} 상세를 거치지 않고 이 게시 페이지로 바로 이동한다 */
+  htmlPath?: string;
   /** true면 날짜와 무관하게 항상 최상단 고정 (버전업 전까지 유지) */
   pinned?: boolean;
   /** true면 오피니언 전용 칸에 노출 (분석 5칸 집계에서 제외) */
@@ -79,6 +81,20 @@ export type FeaturedReport = {
 };
 
 export const featuredReports: FeaturedReport[] = [
+  {
+    id: "r-029",
+    category: "봉기지수 · 미국",
+    categoryEn: "Uprising Index · United States",
+    date: "2026-12-03",
+    author: "김기섭",
+    title: "트럼프 2기 레임덕 관찰보고서 — 조기 발현, 몽황 구조, 기생 권력의 측정",
+    titleEn: "Observation Report on the Trump Second-Term Lame Duck — Early Onset, the 'Dream-Emperor' Structure, and Measuring Parasitic Power",
+    excerpt: "취임 직후 47%였던 지지율(Reuters/Ipsos)이 2026년 10월 31%까지 내려간 20개월의 궤적을 시계열로 놓고, 행정명령 의존·관세 마감의 반복 연장·이란전의 장기화·국방장관에 대한 여당 내 탄핵 발의·거부권 운용을 차례로 기록했다. 수혜 기대에 따라 움직이는 지지 집단의 이합, 피드백이 차단되는 '몽황' 구조, 이익집단이 대통령을 플랫폼으로 쓰는 기생 구조를 Λ¹² 틀에 대입한다. 판정은 체제 붕괴 없는 수축존속 경로다. 출처마다 기관·날짜·성향을 표기했다.",
+    excerptEn: "The report lays out the 20-month trajectory in which approval fell from 47% just after inauguration to 31% in October 2026 (Reuters/Ipsos), then records in turn the reliance on executive orders, the repeated extension of tariff deadlines, the prolonged Iran war, an impeachment resolution against the defense secretary from within the governing party, and the use of the veto. It maps onto the Λ¹² framework the shifting coalition of supporters who move with expected benefits, the 'dream-emperor' structure in which feedback is blocked, and the parasitic structure in which interest groups use the president as a platform. The verdict is a path of contraction and survival without regime collapse. Each source is labelled with its organisation, date and leaning.",
+    image: "/images/cards/r-029.webp",
+    tone: "dark" as const,
+    htmlPath: "/nations/americas/trump_lameduck_observation_v4_20261203.html",
+  },
   {
     id: "r-028",
     category: "오피니언 · 청해 칼럼",
@@ -90,6 +106,7 @@ export const featuredReports: FeaturedReport[] = [
     excerpt: "올해 1월 장중 온스당 5,589달러를 찍은 금은 국내에서 열 달 사이 42%가 내렸다. 금이 떨어진 자리에서, 자본이 어디를 가리키고 있는지를 본다. 안전자산이라는 이름의 변질, 흐름이 막힌 자본의 포악함, 이리떼와 그물, 그림자 자본, 그리고 사라지지 않고 계보를 잇는 기술을 차례로 짚는다. 순환의 끝에서 자본은 다시 금을 가리킬 것이라고 본다.",
     excerptEn: "Gold touched an intraday high of $5,589 an ounce in January and has since fallen 42% in Korea over ten months. From the place where gold fell, this column looks at where capital is pointing. It traces in turn the corruption of the name 'safe-haven asset', the ferocity of capital whose flow has been blocked, the wolf pack and the net, shadow capital, and technology that does not vanish but carries on its lineage. At the end of the cycle, it argues, capital will point to gold again.",
     image: "/images/cards/r-028.svg",
+    htmlPath: "/engines/opinion/청해칼럼_정체된산업의정점_20261125.html",
     tone: "dark" as const,
     opinion: true, // ★ 오피니언 전용 칸 — 최신 칼럼 1편 노출(r-025는 오피니언 목록에 유지)
   },
@@ -104,6 +121,7 @@ export const featuredReports: FeaturedReport[] = [
     excerpt: "뉴스타파와 국제 탐사보도('Inside Deutsche Bank', 56개 매체·230명+ 기자)가 드러낸 사실을 모아 구조와 시계열로 데이터화했다. 통제가 닿아야 할 표층 아래 면제·연결망·소유의 가림막이 세 겹이고, 그 장치들이 유출 직전 몇 달에 연달아 켜졌다. 돈이 자라는 고리는 다 이어지고, 그 돈을 멈추는 고리(통제)는 다섯 군데가 잘려 있다. 대북 제재 감시의 '구멍'(뉴스타파)에서 환거래 88%와 BVI·러시아 역외 서비스 회사가 그 구조를 실물로 보여준다. 담론육층으로 읽고 국가분석엔진으로 종합하되, 6층(지도자의 덕목)은 비워 둔다. 특정인의 유죄를 단정하지 않는다 — 의혹은 의혹으로.",
     excerptEn: "Facts surfaced by Newstapa and the international 'Inside Deutsche Bank' consortium (56 outlets, 230+ journalists) are gathered and turned into structure and a timeline. Beneath the surface that control should reach lie three screens — immunity, network and ownership — switched on one after another in the months before the leak. The loop that grows money is fully connected; the loop that stops it (control) is cut in five places. The gap in North Korea sanctions monitoring (Newstapa) — 88% correspondent-banking flows and a BVI/Russian offshore-service firm — shows the structure in the concrete. Read through the six-layer discourse and synthesized with the national-analysis engine, with layer 6 (the virtue of leaders) left open. No one is pronounced guilty — allegations are marked as allegations.",
     image: "/images/cards/r-027.svg",
+    htmlPath: "/engines/press/도이체방크유출_가림막브리핑_20261122.html",
     tone: "dark" as const,
   },
   {
@@ -117,6 +135,7 @@ export const featuredReports: FeaturedReport[] = [
     excerpt: "GDELT 199개국 일별 보도, ACLED 212개국 원자료, 197개국 헤드라인, 공공 출처로 확인한 사건 20건을 겹쳐 읽었다. 분류는 두 갈래다. 최근 30일 수치로 본 현재 국면(시위 급증·폭력 동반 소요)과, 확인된 쿠데타·정권 퇴진·외국 개입이다. 보도량이 충분한 74개국 가운데 20개국이 급증 또는 소요 기준에 들었고 그중 10개국이 유럽이다. 유럽 전체의 시위 비중은 1.89배가 됐고, 포르투갈·프랑스·이탈리아·벨기에·세르비아 순으로 배율이 컸다. 해석은 하지 않는다 — 판정 기준과 한계를 함께 싣는다.",
     excerptEn: "This report cross-reads daily GDELT coverage of 199 countries, ACLED raw data for 212 countries, headlines from 197 countries and 20 events confirmed from public sources. The classification has two tracks: the current phase measured over the last 30 days (protest surge, unrest with violence) and confirmed coups, ousters and foreign interventions. Of 74 countries with enough coverage, 20 met the surge or unrest threshold, 10 of them in Europe. Europe's overall protest share rose 1.89-fold, with the largest ratios in Portugal, France, Italy, Belgium and Serbia. No interpretation — the thresholds and limits are printed alongside.",
     image: "/images/cards/r-026.svg",
+    htmlPath: "/engines/ui/acled/UI_World_Unrest_Observation_20261112.html",
     tone: "dark" as const,
   },
   {
@@ -130,6 +149,7 @@ export const featuredReports: FeaturedReport[] = [
     excerpt: "2026년 가을, 유럽의 거리를 가장 먼저 채운 것은 15~18세 고교생들이었다. 이 시위들을 한 줄로 꿰는 것은 생활비, 주거, 무너진 학교, 그리고 일해도 나아지지 않는 삶이다. 프랑스의 연금과 노동 비용, 한국의 학업과 일자리, 독일의 직업훈련을 차례로 짚고 묻는다. 노동을 존중하는 사회는 법 하나, 정책 하나로 오지 않는다. 그 한 사람 한 사람의 정지선이 모여야 한다.",
     excerptEn: "In autumn 2026 the first to fill Europe's streets were high-school students aged 15 to 18. What threads these protests together is the cost of living, housing, crumbling schools, and lives that do not improve however hard people work. Tracing France's pensions and labour costs, Korea's schooling and jobs, and Germany's vocational training, the column asks its question. A society that respects labour does not arrive with one law or one policy; it needs each person's own stop line.",
     image: "/images/cards/r-025.svg",
+    htmlPath: "/engines/opinion/청해칼럼_노동의참됨에대하여_20261111.html",
     tone: "dark" as const,
     opinion: true, // ★ 오피니언 전용 칸 — 최신 칼럼 1편 노출(r-024는 오피니언 목록에 유지)
   },
@@ -331,6 +351,7 @@ export const featuredReports: FeaturedReport[] = [
     excerpt: "η·BSLI 138국 전수 산출. Pearson r=0.7551 강한 양의 상관 확인. HH 안정번영 51국 / HL 민생위기 18국 / LH 민생선행 18국 / LL 이중취약 51국. 한국 HH·인도네시아 HL 확정.",
     excerptEn: "Full computation for 138 countries. Pearson r=0.7551 strong positive correlation confirmed. HH Stable Prosperity 51 / HL Livelihood Crisis 18 / LH Livelihood-Led 18 / LL Dual Vulnerability 51. Korea HH · Indonesia HL confirmed.",
     image: "/images/cards/r-007.svg",
+    htmlPath: "/engines/lambda12/Lambda12_BSLI_Joint_138Nations_20260718.html",
     tone: "light" as const,
     pinned: true, // ★ 상단 고정 — 통합 국가분석 정본. 버전업 시 이 항목만 수정.
   },
@@ -345,6 +366,7 @@ export const featuredReports: FeaturedReport[] = [
     excerpt: "서민층(소득 30~50분위) 衣食住 기층 압박을 137개국 × 2016–2024년, 1,002셀 시계열로 구축한 상반기 정본. 정본 대조 r=0.976 · F_ML 정합 r=0.988. 등급분포 A/B 22 · C 10 · D 16 · E 89 — 다수 국가가 기본생활선(0) 아래에 머문다. 국가별 2016→2024 궤적 스파크라인 수록.",
     excerptEn: "The first-half canon: food/housing pressure on the 30th–50th income percentiles across 137 countries × 2016–2024, 1,002 cells. Canon correlation r=0.976 · F_ML consistency r=0.988. Grades A/B 22 · C 10 · D 16 · E 89 — most countries remain below the basic-living line (0). Includes per-country 2016→2024 sparkline trajectories.",
     image: "/images/cards/r-009.svg",
+    htmlPath: "/engines/bsli/BSLI_2026H1_시계열_전체_v1.2_20260726.html",
     tone: "light" as const,
     pinned: true, // ★ 상단 고정 — BSLI 시계열 정본. 하반기판 나오면 이 항목을 갱신(신규 추가 금지).
   },
