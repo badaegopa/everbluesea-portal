@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<rect width="800" height="600" fill="#2A3D35"/><rect x="0" y="0" width="800" height="6" fill="#B8850E"/>
+<g opacity="0.55" fill="none" stroke-width="3">
+<circle cx="400" cy="470" r="70" stroke="#C0392B" stroke-dasharray="7 6"/>
+<circle cx="400" cy="470" r="40" stroke="#8fae9f"/>
+</g>
+<circle cx="400" cy="470" r="14" fill="#EFC97A"/>
+<g fill="#C8E0DC"><circle cx="330" cy="430" r="8"/><circle cx="470" cy="440" r="8"/><circle cx="455" cy="510" r="8"/><circle cx="350" cy="515" r="8"/></g>
+<text x="400" y="150" text-anchor="middle" font-family="'Courier New',monospace" font-size="16" fill="#C8E0DC" letter-spacing="3">분쟁 관측 · 중동</text>
+<text x="400" y="235" text-anchor="middle" font-family="Georgia,serif" font-size="42" font-weight="bold" fill="#EFC97A">2026 이란 전쟁</text>
+<text x="400" y="300" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#F5F3EE">중간 관측 보고서 #1</text>
+<text x="400" y="350" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#C8E0DC">개전 284일째 · 국가분석 엔진 · 권력기생 루프 · 지정학 · 글로벌 경제</text>
+<text x="400" y="590" text-anchor="middle" font-family="'Courier New',monospace" font-size="13" fill="#8fae9f">Conflict Observation · everbluesea.org · 2026-12-09</text>
+</svg>

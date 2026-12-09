@@ -82,6 +82,20 @@ export type FeaturedReport = {
 
 export const featuredReports: FeaturedReport[] = [
   {
+    id: "r-030",
+    category: "분쟁 관측 · 이란 전쟁",
+    categoryEn: "Conflict Observation · Iran War",
+    date: "2026-12-09",
+    author: "김기섭",
+    title: "2026 이란 전쟁 중간 관측 보고서 #1 — 동결된 전쟁과 흔들리는 두 지도자",
+    titleEn: "The 2026 Iran War, Interim Observation Report #1 — A Frozen War and Two Leaders on Shifting Ground",
+    excerpt: "개전 284일째의 관측 기록이다. 호르무즈 해협은 아직 열리지 않았고 통항은 전쟁 전보다 약 65% 적다(IMO). 국가분석 엔진 정본으로 이란·이스라엘·미국의 개전 직전 구조를 비교하고, 권력기생지수(§37) 포획틀로 지도자별 활성 루프를 판정했다. 지정학 관계망, 해협에서 생활비까지 이어지는 경제 전이, 의회의 전쟁 예산 제한 요구와 셧다운 압박 속의 트럼프, 새 정부에 맞서 지지층을 거리로 부르는 네타냐후를 기록한다. 예측하지 않고 현재 진행 방향까지만 적었다.",
+    excerptEn: "An observation record on day 284 of the war. The Strait of Hormuz has not reopened, and transits are about 65% below pre-war levels (IMO). Using the canonical National Analysis Engine values, it compares the pre-war structures of Iran, Israel and the United States, and applies the capture framework of the Power Parasite Index (§37) to identify the active loops around each leader. It records the geopolitical network, the economic transmission from the strait to the cost of living, Trump amid congressional demands to limit war funding and shutdown pressure, and Netanyahu calling supporters onto the streets against the incoming government. It makes no forecast and records only the current direction.",
+    image: "/images/cards/r-030.svg",
+    tone: "dark" as const,
+    htmlPath: "/nations/middle-east/이란전쟁_중간관측보고서1_v1.0_20261209.html",
+  },
+  {
     id: "r-029",
     category: "봉기지수 · 미국",
     categoryEn: "Uprising Index · United States",
