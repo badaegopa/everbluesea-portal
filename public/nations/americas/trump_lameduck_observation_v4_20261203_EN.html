@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Trump Second Term Lame-Duck Observation Report v3 | Everblue Sea Institute</title>
+<style>
+  :root {
+    --bg: #F5F3EE;
+    --header: #2A3D35;
+    --green: #5E9186;
+    --gold: #B8850E;
+    --gold-light: #C9A24B;
+    --red: #C0392B;
+    --border: #DDD8CE;
+    --text: #2C2C2C;
+    --subtext: #555;
+    --card-bg: #FFFFFF;
+    --tag-bg: #EAE7E0;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Georgia, serif; background: var(--bg); color: var(--text); line-height: 1.75; }
+
+  header {
+    background: var(--header);
+    color: #fff;
+    padding: 36px 40px 28px;
+    border-bottom: 3px solid var(--gold);
+  }
+  .inst-label { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold-light); margin-bottom: 10px; }
+  header h1 { font-size: 26px; font-weight: normal; line-height: 1.4; margin-bottom: 10px; }
+  .header-meta { font-size: 12px; color: #aaa; display: flex; gap: 20px; flex-wrap: wrap; }
+  .tag { display: inline-block; background: var(--tag-bg); color: var(--subtext); font-size: 11px; padding: 2px 8px; border-radius: 3px; margin: 2px; font-family: 'Courier New', monospace; }
+  .tag-red { background: #FDECEA; color: var(--red); }
+  .tag-gold { background: #FDF6E3; color: var(--gold); }
+
+  .container { max-width: 900px; margin: 0 auto; padding: 36px 24px 60px; }
+
+  /* ── VERDICT LEAD (서두 결론) ── */
+  .verdict-lead {
+    background: var(--header);
+    color: #fff;
+    padding: 32px 36px;
+    margin-bottom: 40px;
+    border-left: 5px solid var(--gold);
+  }
+  .verdict-lead .vl-label {
+    font-size: 10px;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    margin-bottom: 14px;
+  }
+  .verdict-lead .vl-title {
+    font-size: 20px;
+    font-weight: normal;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    color: #fff;
+  }
+  .verdict-lead .vl-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 14px;
+    margin-top: 16px;
+  }
+  .vl-item { border-top: 1px solid rgba(255,255,255,0.2); padding-top: 10px; }
+  .vl-item .vi-val { font-size: 24px; color: var(--gold-light); font-weight: bold; }
+  .vl-item .vi-val.red { color: #e88; }
+  .vl-item .vi-label { font-size: 11px; color: #bbb; margin-top: 2px; }
+  .vl-path {
+    margin-top: 20px;
+    padding: 14px 16px;
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.15);
+    font-size: 13px;
+    color: #ddd;
+    line-height: 1.7;
+  }
+
+  /* ── NOTICE ── */
+  .notice-box { background: #FDF6E3; border-left: 4px solid var(--gold); padding: 14px 18px; margin-bottom: 32px; font-size: 13px; color: #6B5500; }
+
+  /* ── SECTION ── */
+  .section { margin-bottom: 52px; }
+  .section-title { font-size: 13px; font-weight: bold; letter-spacing: 1.5px; text-transform: uppercase; color: var(--green); border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-bottom: 20px; }
+  h2 { font-size: 19px; font-weight: normal; margin-bottom: 16px; color: var(--header); }
+  h3 { font-size: 15px; font-weight: bold; margin: 20px 0 10px; color: var(--header); }
+  p { margin-bottom: 14px; font-size: 14.5px; }
+
+  /* ── KPI GRID ── */
+  .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 14px; margin-bottom: 32px; }
+  .kpi-card { background: var(--card-bg); border: 1px solid var(--border); border-top: 3px solid var(--green); padding: 16px 14px 14px; text-align: center; }
+  .kpi-card.red { border-top-color: var(--red); }
+  .kpi-card.gold { border-top-color: var(--gold); }
+  .kpi-val { font-size: 28px; color: var(--header); font-weight: bold; }
+  .kpi-val.red { color: var(--red); }
+  .kpi-val.gold { color: var(--gold); }
+  .kpi-label { font-size: 11px; color: var(--subtext); margin-top: 4px; }
+  .kpi-note { font-size: 10px; color: #999; margin-top: 2px; }
+
+  /* ── TABLE ── */
+  table { width: 100%; border-collapse: collapse; font-size: 13px; margin-bottom: 20px; }
+  th { background: var(--header); color: #fff; padding: 9px 12px; text-align: left; font-weight: normal; font-size: 12px; }
+  td { padding: 8px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  tr:nth-child(even) td { background: #F9F7F3; }
+  td.low { color: var(--red); font-weight: bold; }
+  td.note { color: var(--subtext); font-size: 12px; }
+  td.source-org { font-family: 'Courier New', monospace; font-size: 11px; color: var(--green); }
+
+  /* ── TIMELINE ── */
+  .timeline { list-style: none; padding: 0; margin: 0 0 20px; }
+  .timeline li { display: grid; grid-template-columns: 130px 1fr; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 13.5px; align-items: start; }
+  .tl-date { font-family: 'Courier New', monospace; font-size: 11.5px; color: var(--gold); padding-top: 2px; white-space: nowrap; }
+  .tl-ev { line-height: 1.6; }
+  .tl-ev strong { color: var(--red); }
+  .tl-ev em { color: var(--subtext); font-style: normal; font-size: 12px; }
+  .tl-src { font-size: 11px; color: var(--green); font-family: 'Courier New', monospace; display: block; margin-top: 2px; }
+
+  /* ── CHART BOX ── */
+  .chart-box { background: var(--card-bg); border: 1px solid var(--border); padding: 20px; margin-bottom: 24px; }
+  .chart-title { font-size: 12px; color: var(--subtext); margin-bottom: 12px; font-family: 'Courier New', monospace; }
+
+  /* ── LAMBDA BOX (Λ¹² 대입) ── */
+  .lambda-box {
+    background: #EEF4F3;
+    border: 1px solid var(--green);
+    border-left: 4px solid var(--green);
+    padding: 16px 20px;
+    margin: 24px 0;
+  }
+  .lambda-box .lb-label {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--green);
+    margin-bottom: 10px;
+    font-family: 'Courier New', monospace;
+  }
+  .lambda-box .lb-row {
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    gap: 8px;
+    font-size: 13px;
+    margin-bottom: 6px;
+    align-items: start;
+  }
+  .lambda-box .lb-key {
+    font-family: 'Courier New', monospace;
+    color: var(--green);
+    font-size: 12px;
+  }
+  .lambda-box .lb-val { color: var(--text); }
+  .lambda-box .lb-val.warn { color: var(--red); }
+  .lambda-box .lb-val.mid { color: var(--gold); }
+
+  /* ── ANALYSIS CARDS ── */
+  .analysis-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 24px; }
+  @media (max-width: 600px) { .analysis-grid { grid-template-columns: 1fr; } }
+  .analysis-card { background: var(--card-bg); border: 1px solid var(--border); padding: 16px; }
+  .analysis-card .label { font-size: 10px; text-transform: uppercase; letter-spacing: 1px; color: var(--gold); margin-bottom: 8px; }
+  .analysis-card p { font-size: 13px; margin-bottom: 0; }
+
+  /* ── FORMULA BOX ── */
+  .formula-box { background: #F0EEE9; border: 1px solid var(--border); padding: 16px 18px; font-family: 'Courier New', monospace; font-size: 13px; margin-bottom: 16px; line-height: 2; }
+  .formula-box .comment { color: var(--subtext); font-size: 11px; }
+
+  /* ── VERDICT BOX ── */
+  .verdict-box { border: 2px solid var(--red); padding: 20px 22px; margin: 24px 0; background: #FDECEA; }
+  .verdict-box .verdict-label { font-size: 10px; text-transform: uppercase; letter-spacing: 2px; color: var(--red); margin-bottom: 10px; }
+  .verdict-box p { font-size: 14px; color: #5a0a0a; margin-bottom: 8px; }
+
+  /* ── PATHWAY GRID ── */
+  .pathway-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 20px 0; }
+  @media (max-width: 600px) { .pathway-grid { grid-template-columns: 1fr; } }
+  .pathway-card { border: 1px solid var(--border); background: var(--card-bg); padding: 14px; text-align: center; }
+  .pathway-card .p-code { font-size: 22px; color: var(--green); font-weight: bold; margin-bottom: 6px; }
+  .pathway-card.active { border-color: var(--red); background: #FDECEA; }
+  .pathway-card.active .p-code { color: var(--red); }
+  .pathway-card .p-name { font-size: 12px; color: var(--subtext); margin-bottom: 8px; }
+  .pathway-card .p-desc { font-size: 11px; line-height: 1.5; color: var(--text); }
+
+  /* ── SOURCES ── */
+  .source-list { list-style: none; padding: 0; }
+  .source-list li { padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 12px; display: grid; grid-template-columns: 60px 1fr; gap: 10px; align-items: start; }
+  .src-num { font-family: 'Courier New', monospace; color: var(--gold); font-size: 11px; padding-top: 2px; }
+  .src-body .src-org { font-weight: bold; color: var(--header); }
+  .src-body .src-url { color: var(--green); font-family: 'Courier New', monospace; word-break: break-all; }
+  .src-body .src-date { color: var(--subtext); }
+  .src-body .src-bias { color: var(--red); font-size: 11px; }
+
+  /* ── LINK BOX ── */
+  .link-box { border: 1px dashed var(--gold); padding: 16px 18px; background: #FDF6E3; margin: 24px 0; font-size: 13px; }
+  .link-box .lb-label { font-size: 10px; text-transform: uppercase; letter-spacing: 1px; color: var(--gold); margin-bottom: 8px; }
+
+  /* ── CLOSING VERSE ── */
+  .closing-verse {
+    text-align: center;
+    padding: 48px 32px;
+    border-top: 1px solid var(--border);
+    margin-top: 40px;
+  }
+  .closing-verse .cv-placeholder {
+    font-size: 15px;
+    font-style: italic;
+    color: var(--gold);
+    line-height: 2;
+    letter-spacing: 0.5px;
+    border: 1px dashed var(--gold-light);
+    display: inline-block;
+    padding: 20px 36px;
+    background: #FDF6E3;
+  }
+  .closing-verse .cv-text {
+    font-size: 15px;
+    font-style: italic;
+    color: var(--gold);
+    line-height: 2;
+    letter-spacing: 0.5px;
+    display: inline-block;
+    max-width: 760px;
+    text-align: left;
+  }
+  .closing-verse .cv-attr { font-size: 11px; color: #aaa; margin-top: 12px; letter-spacing: 1px; }
+
+  /* ── FOOTER ── */
+  footer { border-top: 1px solid var(--border); padding: 32px 40px; text-align: center; }
+  .footer-slogan { font-style: italic; color: var(--gold-light); font-size: 13px; margin-bottom: 10px; }
+  .footer-meta { font-size: 11px; color: #aaa; }
+
+  /* ── BIAS TAG ── */
+  .bias { display: inline-block; font-size: 10px; border: 1px solid currentColor; padding: 1px 5px; border-radius: 2px; margin-left: 4px; vertical-align: middle; }
+  .bias-r { color: #c0392b; }
+  .bias-l { color: #2980b9; }
+  .bias-n { color: #27ae60; }
+</style>
+</head>
+<body>
+<!-- ══ HEADER ══ -->
+<header>
+<div class="inst-label">Everblue Sea Institute · Country Analysis Series · 2026-12-03</div>
+<h1>Trump Second Term Lame-Duck Observation Report<br/>
+<span style="font-size:16px;color:#aaa;">— Early Manifestation, Dream Emperor Structure, and Measurement of Parasitic Power —</span>
+</h1>
+<div class="header-meta">
+<span>Author: Cheonghae (淸海) (Giseub Kim)</span>
+<span>Institution: Everblue Sea Institute</span>
+<span>Status: Draft v3 — Awaiting Cheonghae's Review</span>
+<span>Date of Drafting: 2026-12-03</span>
+</div>
+<div style="margin-top:12px;">
+<span class="tag">Λ¹² Framework</span>
+<span class="tag">Early Manifestation of Lame-Duck</span>
+<span class="tag tag-red">Uprising Index UI ↑</span>
+<span class="tag tag-gold">PPI Linkage Scheduled</span>
+<span class="tag">Release After the Midterm Elections</span>
+</div>
+</header>
+<div class="container">
+ ══════════════════════════════════════════════
+       VERDICT LEAD — Opening Conclusion
+  ══════════════════════════════════════════════ 
+<div class="verdict-lead">
+<div class="vl-label">Observational Verdict — Preemptive Presentation of Conclusion</div>
+<div class="vl-title">
+      The second Trump administration is a lame duck.<br/>
+      It is an early manifestation. And it is structural.
+    </div>
+<p style="color:#ccc;font-size:13.5px;line-height:1.8;margin-bottom:0;">
+      Approval rating: 47% at inauguration → currently 31% (Reuters/Ipsos, 2026.10). Bypassed Congress with 204 executive orders, but real-world feedback was blocked.
+      8 months of the Iran War (2026.02.28~), repeated unenforced deadlines, Hegseth impeachment motion introduced from within the ruling party (2026.11.09).
+      As measured by the Λ¹² Framework, the United States is currently on the <strong style="color:var(--gold-light);">contracted survival (RC) path</strong> — entered the stage of contracted survival without systemic collapse.
+    </p>
+<div class="vl-grid">
+<div class="vl-item">
+<div class="vi-val red">31%</div>
+<div class="vi-label">Current Approval Rating (All-Time Low)</div>
+</div>
+<div class="vl-item">
+<div class="vi-val red">−16%p</div>
+<div class="vi-label">Decline Relative to Inauguration</div>
+</div>
+<div class="vl-item">
+<div class="vi-val">204 Cases</div>
+<div class="vi-label">Executive Orders (All-Time Record)</div>
+</div>
+<div class="vl-item">
+<div class="vi-val red">8 Months</div>
+<div class="vi-label">Duration of the US–Iran War</div>
+</div>
+</div>
+<div class="vl-path">
+<strong style="color:var(--gold-light);">Λ¹² Path Verdict:</strong> WD (contracted survival) — Contracted survival.
+      Conditions for a rise in UI met, but without military/police defection, falls short of P* (threshold 0.446). Actual functioning weakens while maintaining constitutional form.
+    </div>
+</div>
+<!-- NOTICE -->
+<div class="notice-box">
+<strong>Publication Conditions:</strong> Drafted under Cheonghae's assessment that it can be published after the November 2026 U.S. midterm elections.
+    Subject of analysis: 2025.01.20 (Inauguration) ~ 2026.11 (Immediately after midterm elections).
+    All figures are based on stated sources. Biased media outlets are noted separately.
+  </div>
+ ══════════════════════════════════════════════
+       §01 — Approval Rating Time Series
+  ══════════════════════════════════════════════ 
+<div class="section">
+<div class="section-title">§01 · Approval Rating Time Series — Empirical Demonstration of the Lame-Duck Trajectory</div>
+<h2>47% at Inauguration → All-Time Low of 31%: 20-Month Downward Trajectory</h2>
+<div class="chart-box">
+<div class="chart-title">Trump Second Term Approval Rating Time Series (Based on Reuters/Ipsos, supplemented by major polls)</div>
+<svg style="width:100%;height:auto;" viewbox="0 0 820 280" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<lineargradient id="ag" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#5E9186" stop-opacity="0.3"></stop>
+<stop offset="100%" stop-color="#5E9186" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+<line stroke="#DDD8CE" stroke-width="1" x1="60" x2="60" y1="20" y2="240"></line>
+<line stroke="#DDD8CE" stroke-width="1" x1="60" x2="800" y1="240" y2="240"></line>
+<text fill="#999" font-size="10" text-anchor="end" x="52" y="43">60%</text>
+<line stroke="#EEE" stroke-dasharray="3,3" stroke-width="1" x1="60" x2="800" y1="40" y2="40"></line>
+<text fill="#999" font-size="10" text-anchor="end" x="52" y="93">50%</text>
+<line stroke="#EEE" stroke-dasharray="3,3" stroke-width="1" x1="60" x2="800" y1="90" y2="90"></line>
+<text fill="#999" font-size="10" text-anchor="end" x="52" y="143">40%</text>
+<line stroke="#EEE" stroke-dasharray="3,3" stroke-width="1" x1="60" x2="800" y1="140" y2="140"></line>
+<text fill="#999" font-size="10" text-anchor="end" x="52" y="193">30%</text>
+<line stroke="#EEE" stroke-dasharray="3,3" stroke-width="1" x1="60" x2="800" y1="190" y2="190"></line>
+<text fill="#999" font-size="10" text-anchor="end" x="52" y="243">20%</text>
+<line stroke="#C0392B" stroke-dasharray="4,3" stroke-width="1" x1="649" x2="649" y1="20" y2="240"></line>
+<text fill="#C0392B" font-size="9" x="651" y="30">Outbreak of the Iran War</text>
+<text fill="#C0392B" font-size="9" x="651" y="40">2026.02.28</text>
+<line stroke="#B8850E" stroke-dasharray="4,3" stroke-width="1" x1="795" x2="795" y1="20" y2="240"></line>
+<polygon fill="url(#ag)" points="60,90 109,40 158,90 257,140 355,150 404,140 453,140 502,160 551,140 600,140 649,160 698,170 747,180 772,165 787,180 800,185 800,240 60,240"></polygon>
+<polyline fill="none" points="60,90 109,40 158,90 257,140 355,150 404,140 453,140 502,160 551,140 600,140 649,160 698,170 747,180 772,165 787,180 800,185" stroke="#5E9186" stroke-width="2.5"></polyline>
+<circle cx="60" cy="90" fill="#5E9186" r="4"></circle>
+<circle cx="109" cy="40" fill="#5E9186" r="4"></circle>
+<circle cx="158" cy="90" fill="#5E9186" r="4"></circle>
+<circle cx="257" cy="140" fill="#5E9186" r="4"></circle>
+<circle cx="355" cy="150" fill="#5E9186" r="4"></circle>
+<circle cx="404" cy="140" fill="#5E9186" r="4"></circle>
+<circle cx="453" cy="140" fill="#5E9186" r="4"></circle>
+<circle cx="502" cy="160" fill="#B8850E" r="4"></circle>
+<circle cx="551" cy="140" fill="#5E9186" r="4"></circle>
+<circle cx="600" cy="140" fill="#5E9186" r="4"></circle>
+<circle cx="649" cy="160" fill="#B8850E" r="4"></circle>
+<circle cx="698" cy="170" fill="#C0392B" r="4"></circle>
+<circle cx="747" cy="180" fill="#C0392B" r="4"></circle>
+<circle cx="772" cy="165" fill="#C0392B" r="4"></circle>
+<circle cx="787" cy="180" fill="#C0392B" r="4"></circle>
+<circle cx="800" cy="185" fill="#C0392B" r="4"></circle>
+<text fill="#2A3D35" font-size="10" text-anchor="middle" x="60" y="84">47%</text>
+<text fill="#2A3D35" font-size="10" text-anchor="middle" x="109" y="34">54%</text>
+<text fill="#C0392B" font-size="10" text-anchor="start" x="802" y="180">31%</text>
+<text fill="#C0392B" font-size="10" text-anchor="middle" x="747" y="175">34%</text>
+<text fill="#C0392B" font-size="10" text-anchor="middle" x="698" y="165">36%</text>
+<text fill="#999" font-size="9" text-anchor="middle" x="60" y="255">Inauguration</text>
+<text fill="#999" font-size="9" text-anchor="middle" x="158" y="255">2025.02</text>
+<text fill="#999" font-size="9" text-anchor="middle" x="355" y="255">2025.08</text>
+<text fill="#999" font-size="9" text-anchor="middle" x="551" y="255">2025.12</text>
+<text fill="#999" font-size="9" text-anchor="middle" x="747" y="255">2026.04</text>
+<text fill="#999" font-size="9" text-anchor="middle" x="800" y="255">2026.10</text>
+<rect fill="#5E9186" height="3" width="12" x="62" y="265"></rect>
+<text fill="#666" font-size="9" x="78" y="270">Approval Rating (Based on Reuters/Ipsos)</text>
+<line stroke="#C0392B" stroke-dasharray="3,2" stroke-width="1" x1="200" x2="212" y1="267" y2="267"></line>
+<text fill="#666" font-size="9" x="216" y="270">Outbreak of the Iran War (2026.02.28)</text>
+</svg>
+</div>
+<table>
+<thead>
+<tr><th>Survey Period</th><th>Approval Rating</th><th>Disapproval Rating</th><th>Source Institution</th><th>Remarks</th></tr>
+</thead>
+<tbody>
+<tr><td>2025.01.20–21 (Inauguration Day)</td><td>47%</td><td>41%</td><td class="source-org">Reuters/Ipsos</td><td class="note">First poll immediately following inauguration</td></tr>
+<tr><td>2025.01.22</td><td>54%</td><td>—</td><td class="source-org">Ballotpedia avg</td><td class="note">All-time peak of the second term</td></tr>
+<tr><td>2025.02 (Immigration issue)</td><td>50%</td><td>—</td><td class="source-org">Reuters/Ipsos</td><td class="note">Initial support for immigration crackdowns</td></tr>
+<tr><td>2025.08.13–18</td><td>40%</td><td>54%</td><td class="source-org">Reuters/Ipsos</td><td class="note">First drop to the 40% range</td></tr>
+<tr><td>2025.11.14–17</td><td class="low">38%</td><td>60%</td><td class="source-org">Reuters/Ipsos</td><td class="note">Tied for lowest at the time</td></tr>
+<tr><td>2026.01.29</td><td>37%</td><td>61%</td><td class="source-org">Pew Research Center</td><td class="note">Pew survey at 1 year into term</td></tr>
+<tr><td>2026.03.24</td><td class="low">36%</td><td>—</td><td class="source-org">Reuters/Ipsos</td><td class="note">Sharp drop due to backlash against the Iran War; lowest at the time</td></tr>
+<tr><td>2026.04 (Pew)</td><td class="low">34%</td><td>61%</td><td class="source-org">Pew Research Center</td><td class="note">Lowest in a single poll during the second term</td></tr>
+<tr><td>2026.07.24–26</td><td>37%</td><td>61%</td><td class="source-org">Reuters/Ipsos</td><td class="note">Net approval −24pt</td></tr>
+<tr><td>2026.09</td><td class="low">32%</td><td>—</td><td class="source-org">Reuters/Ipsos</td><td class="note">All-time low (at the time)</td></tr>
+<tr><td>2026.10</td><td class="low">31%</td><td>—</td><td class="source-org">Reuters/Ipsos</td><td class="note">New all-time low (across entire political career)</td></tr>
+<tr><td>2026.11 (After midterm elections)</td><td>32%</td><td>—</td><td class="source-org">Reuters/Ipsos</td><td class="note">Slight rebound immediately after the midterm elections</td></tr>
+</tbody>
+</table>
+ Coalition Shift Inference Box 
+<div class="analysis-grid" style="margin-top:24px;">
+<div class="analysis-card" style="grid-column:1/-1;">
+<div class="label">Inference — The Structure of Approval Rating Fluctuations: Fixed Base or Beneficiary Base?</div>
+<p style="margin-bottom:12px;">
+          What the data shows is not a single fixed base.
+          Only the 31–34% range represents the absolute lower bound of the fixed base, while the remaining variation (31→54%) is the sum of shifting coalitions that move according to expectations and the realization of benefits.
+        </p>
+<table style="margin-bottom:0;">
+<thead>
+<tr><th>Group</th><th>Benefit Details</th><th>Approval Rating Response Pattern</th></tr>
+</thead>
+<tbody>
+<tr><td>Evangelicals / Religious Right</td><td>Abolition of DEI, appointment of anti-abortion judges</td><td class="note"><strong>Fixed type</strong> — Based on non-economic values, zero defection</td></tr>
+<tr><td>Manufacturing / Rust Belt</td><td>Expectations for tariffs and reshoring</td><td class="note"><strong>Conditional type</strong> — Defection upon unrealized benefits. Primary group behind the 2025.08 decline</td></tr>
+<tr><td>Energy-Consuming Middle Class</td><td>Expectations for fossil fuel deregulation</td><td class="note"><strong>Short-term reactive type</strong> — Reverse defection caused by Iran War energy price headwinds. Primary driver of the 2026.03~04 plunge</td></tr>
+<tr><td>Silicon Valley (DOGE-linked)</td><td>Abolition of AI regulations, expansion of private contracts</td><td class="note"><strong>Elite fixed type</strong> — Small high-net-worth minority, positioned outside the polling population</td></tr>
+</tbody>
+</table>
+<p style="margin-top:12px;margin-bottom:0;font-size:13px;color:var(--subtext);">
+          The 54% peak immediately following inauguration is an overlap between the fixed base and the benefit-anticipating base.
+          Following the outbreak of the Iran War (2026.02.28), skyrocketing energy costs triggered a reverse defection among energy-sensitive segments, driving the steep drop in 2026.03–04.
+          Every time benefits failed to materialize, conditional supporters defected sequentially—this is the structural reason why approval ratings appear to "fluctuate."
+          The weights of these respective groups will be quantified in the PPI (Power Parasite Index) session.
+        </p>
+</div>
+</div>
+ Λ¹² Application 
+<div class="lambda-box">
+<div class="lb-label">Λ¹² Country Analysis Application — §01</div>
+<div class="lb-row"><span class="lb-key">Indicator</span><span class="lb-val">L_elite (Elite Cohesion Index)</span></div>
+<div class="lb-row"><span class="lb-key">Measured Value</span><span class="lb-val warn">Approval rating 31% = State in which only the ruling party's core base remains. Independents and moderates have fully defected. A signal that fissures in L_elite are imminent.</span></div>
+<div class="lb-row"><span class="lb-key">Path Linkage</span><span class="lb-val">Decline in approval rating → Reinforcement of C_internal paradox → Acceleration of blocked feedback → Intensification of lame duck: cyclical structure verified.</span></div>
+<div class="lb-row"><span class="lb-key">Verdict</span><span class="lb-val warn">−16%p in just 20 months post-inauguration. The data supports that the accelerated decline immediately following the outbreak of the Iran War (2026.02.28) is a structural driver.</span></div>
+</div>
+</div>
+ ══════════════════════════════════════════════
+       §02 — Timeline of Executive Orders, Tariffs, and the Iran War
+  ══════════════════════════════════════════════ 
+<div class="section">
+<div class="section-title">§02 · Timeline of Major Policy Actions — Executive Orders, Tariffs, and the Iran War</div>
+<h2>Bypassing Congress, Repeated Declarations, and a Prolonged War</h2>
+<h3>A. Scale of Executive Orders — All-Time Record</h3>
+<table>
+<thead><tr><th>Reference Point</th><th>Number of EOs</th><th>Proclamations</th><th>Memoranda</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>First 100 Days of Presidency (2025.04.29)</td><td>143</td><td>41</td><td>42</td><td class="source-org">Bloomberg / American Presidency Project</td></tr>
+<tr><td>As of 2025.09.16</td><td>204</td><td>85</td><td>50</td><td class="source-org">Ballotpedia</td></tr>
+<tr><td>Full Year 2025 (EO 14147~14297)</td><td>151</td><td>—</td><td>—</td><td class="source-org">Federal Register</td></tr>
+</tbody>
+</table>
+<h3>B. Tariff War Timeline (2025.02 ~ )</h3>
+<ul class="timeline">
+<li>
+<span class="tl-date">2025.02.01</span>
+<div class="tl-ev">Signed EOs simultaneously imposing tariffs on Mexico, China, and Canada: 25% on Canada and Mexico, additional 10% on China.
+        <span class="tl-src">Source: The Guardian / AOL News, 2025.04 "141 executive orders"</span></div>
+</li>
+<li>
+<span class="tl-date">2025.04.02</span>
+<div class="tl-ev"><strong>"Liberation Day"</strong> — EO declaring Reciprocal Tariffs. "April 2, 2025, will be forever remembered as the day American industry was reborn."
+        <span class="tl-src">Source: The Guardian, 2025.04 / PwC "America in Motion" timeline</span></div>
+</li>
+<li>
+<span class="tl-date">2025.07.07</span>
+<div class="tl-ev">Signed EO extending reciprocal tariffs deadline from July 9 to August 1.
+        <span class="tl-src">Source: PwC "America in Motion — Key dates", July 7 entry</span></div>
+</li>
+<li>
+<span class="tl-date">2025.08.11</span>
+<div class="tl-ev">Signed EO granting a 90-day additional extension on high tariffs against China.
+        <span class="tl-src">Source: PwC "America in Motion — Key dates", August 11 entry</span></div>
+</li>
+</ul>
+<h3>C. US–Iran War — Operation Epic Fury (2026.02.28 ~ )</h3>
+<ul class="timeline">
+<li>
+<span class="tl-date">2026.02.28</span>
+<div class="tl-ev"><strong>Launch of joint US–Israeli airstrikes on Iran — Operation Epic Fury.</strong> Supreme Leader Khamenei killed. US and Israel concentrate strikes on nuclear and military facilities.
+        <span class="tl-src">Source: Business Standard, 2026.11.10 / Jewish Virtual Library / ABC News "Inside the first 48 hours"</span></div>
+</li>
+<li>
+<span class="tl-date">2026.03.02</span>
+<div class="tl-ev">Trump predicted that "it will end in 4 to 5 weeks." Repeatedly walked back thereafter.
+        <span class="tl-src">Source: ABC News / PolitiFact "Trump-Hegseth Iran war timeline", 2026.03.30</span></div>
+</li>
+<li>
+<span class="tl-date">2026.03.24</span>
+<div class="tl-ev"><strong>Approval rating 36% — All-time low (at the time) due to backlash against the Iran War.</strong> −11%p compared to inauguration.
+        <span class="tl-src">Source: Forbes / Reuters/Ipsos</span></div>
+</li>
+<li>
+<span class="tl-date">2026.04.02 → 04.05 → 04.07</span>
+<div class="tl-ev">Repeatedly presented negotiation deadlines to Iran. None observed — pattern of unenforced deadlines confirmed.
+        <span class="tl-src">Source: ABC News "Trump's timeline for attacking Iran's critical infrastructure keeps shifting", 2026.04.07</span></div>
+</li>
+<li>
+<span class="tl-date">2026.05 (Project Freedom)</span>
+<div class="tl-ev">Announced "Project Freedom", an escort operation for vessels in the Strait of Hormuz. Intensified energy crisis.
+        <span class="tl-src">Source: ABC News "4 phases of the Iran war", 2026.05.07</span></div>
+</li>
+<li>
+<span class="tl-date">2026.11.10</span>
+<div class="tl-ev">Trump declares that the Iran War is "effectively over" militarily. Duration of war approximately 8 months.
+        <span class="tl-src">Source: Business Standard, 2026.11.10</span></div>
+</li>
+</ul>
+ Λ¹² Application 
+<div class="lambda-box">
+<div class="lb-label">Λ¹² Country Analysis Application — §02</div>
+<div class="lb-row"><span class="lb-key">Indicator</span><span class="lb-val">C_internal (Internal Cohesion) + E_A2 (Economic Inequality Index)</span></div>
+<div class="lb-row"><span class="lb-key">Executive Orders</span><span class="lb-val warn">204 EOs = All-time high reliance on bypassing Congress. The higher C_internal, the more feedback is blocked → paradoxical cycle accelerating lame duck.</span></div>
+<div class="lb-row"><span class="lb-key">Tariff War</span><span class="lb-val mid">Repeated extensions and reversals = Measurement metric for the depletion of executive authority. The pattern of declaration → non-enforcement → redeclaration repeated 3 or more times.</span></div>
+<div class="lb-row"><span class="lb-key">Iran War</span><span class="lb-val warn">Hormuz energy crisis → oil price surge → exacerbation of E_A2 → measurement of UI (Uprising Index) escalation path completed.</span></div>
+<div class="lb-row"><span class="lb-key">Verdict</span><span class="lb-val warn">"It will end in 4 to 5 weeks" → Lasted 8 months. Repeated unenforced deadlines serve as a quantitative signal of approaching the threshold of executive credibility.</span></div>
+</div>
+</div>
+ ══════════════════════════════════════════════
+       §03 — Hegseth Timeline
+  ══════════════════════════════════════════════ 
+<div class="section">
+<div class="section-title">§03 · Hegseth Timeline — Loyalists' Occupation of the Department of Defense</div>
+<h2>From a 51-to-50 Confirmation to an Impeachment Motion from Within the Ruling Party</h2>
+<ul class="timeline">
+<li>
+<span class="tl-date">2017</span>
+<div class="tl-ev">Sexual assault allegation incident occurred. Victim reported to police. FBI failed to interview the victim in subsequent background check.
+        <span class="tl-src">Source: ABC News / Good Morning America "FBI did not interview woman who accused Pete Hegseth of sexual assault in 2017"</span></div>
+</li>
+<li>
+<span class="tl-date">2024.11.29</span>
+<div class="tl-ev">NYT report: Disclosed that Hegseth's mother Penelope (email written 2018.04.30) sent an email to her son accusing him of mistreating women.
+        <span class="tl-src">Source: WRAL "Timeline" / New York Times, 2024.11.29</span></div>
+</li>
+<li>
+<span class="tl-date">2025.01.14</span>
+<div class="tl-ev">Senate Armed Services Committee confirmation hearing. Intensive questioning regarding allegations of sexual assault, heavy drinking, and financial misconduct.
+        <span class="tl-src">Source: ABC News / Good Morning America "Hegseth grilled about sexual misconduct allegations", 2025.01.14</span></div>
+</li>
+<li>
+<span class="tl-date">2025.01.24</span>
+<div class="tl-ev"><strong>Senate 51 to 50 — Passed with Vice President JD Vance's tie-breaking vote.</strong> Narrowest confirmation margin for a Secretary of Defense in history.
+        <span class="tl-src">Source: KRDO / CNN "Pete Hegseth Fast Facts", 2026.11.09</span></div>
+</li>
+<li>
+<span class="tl-date">2025.01.25</span>
+<div class="tl-ev">Sworn in as the 29th U.S. Secretary of Defense.
+        <span class="tl-src">Source: KRDO / CNN "Pete Hegseth Fast Facts"</span></div>
+</li>
+<li>
+<span class="tl-date">2025.12.03</span>
+<div class="tl-ev">IG report on the secondary strike incident against Caribbean "drug boats" submitted to Congress. Hegseth clarified that he "did not see the second strike."
+        <span class="tl-src">Source: ABC7 / ABC13 "Pete Hegseth faces deepening scrutiny from Congress over boat strikes", 2025.12.03</span></div>
+</li>
+<li>
+<span class="tl-date">2026.02.12</span>
+<div class="tl-ev">Federal judge rules Hegseth's attempt to punish a subordinate unconstitutional — characterizes it as retaliatory conduct.
+        <span class="tl-src">Source: KRDO / CNN "Pete Hegseth Fast Facts"</span></div>
+</li>
+<li>
+<span class="tl-date">2026.04.29–30</span>
+<div class="tl-ev">Repeated false claim during House and Senate testimony that "military troops were deployed to polling stations during the 2024 election." Groundless.
+        <span class="tl-src">Source: KRDO / CNN "Pete Hegseth Fast Facts"</span></div>
+</li>
+<li>
+<span class="tl-date">2026.11.09</span>
+<div class="tl-ev"><strong>Republican Representative Thomas Massie introduces Hegseth impeachment motion.</strong> Immediately following the midterm elections. A signal of rebellion within the ruling party.
+        <span class="tl-src">Source: KRDO / CNN "Pete Hegseth Fast Facts", 2026.11.09</span></div>
+</li>
+</ul>
+ Λ¹² Application 
+<div class="lambda-box">
+<div class="lb-label">Λ¹² Country Analysis Application — §03</div>
+<div class="lb-row"><span class="lb-key">Indicator</span><span class="lb-val">L_elite (Elite Cohesion Index) — Loyal Courtier Sub-classification</span></div>
+<div class="lb-row"><span class="lb-key">Selection Criteria</span><span class="lb-val warn">Low Competence / High Loyalty / Low Crisis Response Capability — Hegseth classified as loyalist courtier type.</span></div>
+<div class="lb-row"><span class="lb-key">51:50 Confirmation</span><span class="lb-val mid">Not chosen by Congress, but decided definitively by the Vice President. The first measurable signal of fissures in L_elite.</span></div>
+<div class="lb-row"><span class="lb-key">Impeachment Motion from Within Ruling Party</span><span class="lb-val warn">2026.11.09 motion introduced by Republican Rep. Massie = Confirmation that the threshold of internal fissures in L_elite has been breached.</span></div>
+<div class="lb-row"><span class="lb-key">Verdict</span><span class="lb-val warn">Adhering to loyalist personnel during accelerating lame duck → Loss of crisis response capability → L_elite fissures → Escalation of UI: full causal chain measured.</span></div>
+</div>
+</div>
+ ══════════════════════════════════════════════
+       §04 — Structure of Early Lame-Duck Manifestation
+  ══════════════════════════════════════════════ 
+<div class="section">
+<div class="section-title">§04 · Early Manifestation of Lame Duck — The C_internal Paradox and the Dream Emperor Structure</div>
+<h2>When Feedback Is Blocked, the Ruler Becomes an Emperor</h2>
+<div class="formula-box">
+<div>UI(t) = F(t) − SE(t)</div>
+<div class="comment">※ UI: Uprising Index — Difference between current grievance driving force F(t) and state capacity SE(t)</div>
+<br/>
+<div>C_internal = Internal Cohesion</div>
+<div class="comment">※ Second Trump term paradox: The higher C_internal is, the more real-world feedback is blocked, accelerating the lame duck</div>
+<br/>
+<div>L_elite = Elite Cohesion Index (Degree of internal fissures within the ruling elite group)</div>
+<div class="comment">※ Hegseth impeachment motion (2026.11) is a measurable signal of fissures in L_elite</div>
+</div>
+<p>Cheonghae termed this phenomenon <strong>'Monghwang (Dream Emperor)'</strong>. It is a structure where the perception of being an emperor is reinforced within a staged reality. A state in which the divergence between what is seen from the outside and what is experienced firsthand is maximized — this is the structural essence of the second Trump term's lame duck.</p>
+<table>
+<thead><tr><th>Dream Emperor Pattern</th><th>Trump Second Term Case</th><th>Λ¹² Measurement Metric</th></tr></thead>
+<tbody>
+<tr><td>Selective Acceptance of Reality</td><td>Citing only Rasmussen (conservative-leaning, overestimating by 5–8%p)</td><td>Divergence value between Rasmussen and Reuters/Ipsos</td></tr>
+<tr><td>Repeated Declarations and Non-fulfillment</td><td>Repeated reversals of Iran War deadlines (4–5 times)</td><td>Number of unenforced deadlines ≥ 3</td></tr>
+<tr><td>Adherence to Loyalist Appointees</td><td>Retaining Hegseth despite 51:50 confirmation</td><td>Personnel reversal rate → 0</td></tr>
+<tr><td>Reliance on Bypassing Congress</td><td>204 EOs (143 in first 100 days)</td><td>All-time high EO-to-legislation ratio</td></tr>
+</tbody>
+</table>
+ Λ¹² Application 
+<div class="lambda-box">
+<div class="lb-label">Λ¹² Country Analysis Application — §04</div>
+<div class="lb-row"><span class="lb-key">Indicator</span><span class="lb-val">C_internal Paradox + BSLI (Basic Social Life Index) Linkage</span></div>
+<div class="lb-row"><span class="lb-key">Blocked Feedback</span><span class="lb-val warn">DOGE restructuring and appointment of loyalists → Elimination of dissent channels → Reinforcement of emperor perception. The paradox in which an increase in C_internal actually accelerates the lame duck.</span></div>
+<div class="lb-row"><span class="lb-key">Dream Emperor Structure</span><span class="lb-val mid">Selective acceptance of public opinion (exclusive reliance on Rasmussen) → Disconnect from reality → Repeated administrative misjudgments (Iran War "4 weeks" statement).</span></div>
+<div class="lb-row"><span class="lb-key">Verdict</span><span class="lb-val warn">The Dream Emperor phenomenon is not a subjective feeling but a measurable structure. The count of unenforced deadlines, the personnel reversal rate, and reliance on biased public opinion are all quantifiable.</span></div>
+</div>
+</div>
+ ══════════════════════════════════════════════
+       §05 — Parasitic Structure
+  ══════════════════════════════════════════════ 
+<div class="section">
+<div class="section-title">§05 · Power Parasite Structure — How Interest Groups Use the President</div>
+<h2>Trump is a platform. Each group executes its own agenda on top of it</h2>
+<p>The second Trump administration is not the project of a single leader. It is a parasitic structure where multiple interest groups within a divided United States utilize the shared platform named Trump. Each group realizes its own agenda through Trump, and this does not necessarily align with Trump's personal will.</p>
+<div class="analysis-grid">
+<div class="analysis-card">
+<div class="label">Project 2025 / Heritage Foundation</div>
+<p>Pre-designed prior to 2024 with 900 people trained and a 2,000-page manual. A collective operation aimed at dismantling the administrative state (Administrative State). The EO pattern matches the manual.</p>
+</div>
+<div class="analysis-card">
+<div class="label">Silicon Valley Tech Bloc (DOGE)</div>
+<p>Led by Elon Musk. Driving agendas for deregulation of AI and government digitization. A structure expanding private contracts through federal civil service cuts.</p>
+</div>
+<div class="analysis-card">
+<div class="label">Evangelical and Religious Right</div>
+<p>Abortion, gender, and education agendas. Hegseth's abolition of military DEI and abolition of vaccine mandates reflect the agenda of this group.</p>
+</div>
+<div class="analysis-card">
+<div class="label">Hardline Israel Lobby</div>
+<p>The outbreak of the Iran War (2026.02.28) was the result of months of pressure from Netanyahu. Multiple reports confirmed that in foreign and security agendas, the Israel lobby's agenda preceded the U.S. president's decisions.</p>
+</div>
+</div>
+ Λ¹² Substitution 
+<div class="lambda-box">
+<div class="lb-label">Λ¹² Country Analysis Substitution — §05</div>
+<div class="lb-row"><span class="lb-key">Indicator</span><span class="lb-val">PPI Linkage — Power Parasitism Index (PPI)</span></div>
+<div class="lb-row"><span class="lb-key">Parasitic Mechanism</span><span class="lb-val warn">Acceleration of lame duck → Behavioral pattern of each interest group pouring out agendas before remaining power is exhausted. Structural explanation for the concentrated issuance of EOs.</span></div>
+<div class="lb-row"><span class="lb-key">Division Effect</span><span class="lb-val mid">When the agendas of each group collide, Trump becomes a victim rather than an arbitrator. The end point of a parasitic structure is the exhaustion of the platform.</span></div>
+<div class="lb-row"><span class="lb-key">PPI Linkage</span><span class="lb-val">To be quantified in the PPI session. Decision pending Cheonghae's review.</span></div>
+</div>
+</div>
+ ══════════════════════════════════════════════
+       §06 — Uprising Path Assessment
+  ══════════════════════════════════════════════ 
+<div class="section">
+<div class="section-title">§06 · Final Assessment of Uprising Path — Λ¹² Three Classifications</div>
+<h2>Where is the United States Now?</h2>
+<div class="pathway-grid">
+<div class="pathway-card active">
+<div class="p-code">RC ✓</div>
+<div class="p-name">Residual Contraction</div>
+<div class="p-desc">The regime does not collapse, but contracts and persists. Democratic institutions are maintained formally, but substantive functioning weakens. <strong>Current assessed path.</strong></div>
+</div>
+<div class="pathway-card">
+<div class="p-code">RT</div>
+<div class="p-name">Reorganization After Collapse (Supernova)</div>
+<div class="p-desc">Formation of a new order following cataclysm. Requires shocks at the level of a constitutional crisis, coup, or civil war. Currently, conditions are unmet.</div>
+</div>
+<div class="pathway-card">
+<div class="p-code">PT</div>
+<div class="p-name">Hegemony Transfer (Black Hole)</div>
+<div class="p-desc">Transfer of U.S. hegemony to other forces. The Iran War energy crisis is an accelerating variable, but short-term feasibility is low.</div>
+</div>
+</div>
+<p><strong>Assessment Basis:</strong> Approval rating 31%, midterm election defeat, impeachment motion filed within the ruling party (2026.11.09), accumulation of federal court unconstitutionality rulings → UI rise conditions are met, but without military and police defections, the system collapse threshold (P*=0.446) is not reached. Residual contraction path maintained.</p>
+ Veto Pattern Block 
+<div class="lambda-box" style="margin-top:1.4rem;">
+<div class="lb-label" style="color:var(--gold-light);">Veto Counter-Pressure Pattern — RC-B Sub-path</div>
+<div class="lb-row">
+<span class="lb-key">Trump's Direct Remarks</span>
+<span class="lb-val warn">"I have the ultimate power — it's called 'veto.'" (CBS News, 2026.11.03) · Truth Social: "VETO" (immediately after midterms) · "Hold out with the veto for a few months, and they come to negotiate" — Publicly declaring the veto as a means to break through the lame duck.</span>
+</div>
+<div class="lb-row">
+<span class="lb-key">Confirmed Veto Exercises</span>
+<span class="lb-val mid">2 cases (2025.12.29) — H.R.131 Colorado Drinking Water Pipeline Act, H.R.504 Miccosukee Tribe Land Act. Retaliatory veto against bipartisan bills passed unanimously by both chambers. House override votes 2026.01.08 — 248-177 / 236-188 respectively — falling short of 2/3 threshold, veto sustained.</span>
+</div>
+<div class="lb-row">
+<span class="lb-key">Expansion Pattern</span>
+<span class="lb-val warn">Refusal to sign housing bill (bipartisan, support exceeding override threshold) (2026.06) — Veto targets expanding from local infrastructure to national livelihood areas.</span>
+</div>
+<div class="lb-row">
+<span class="lb-key">Path Branching Assessment</span>
+<span class="lb-val warn">Transition confirmed from RC-A (natural contraction type, transition to power decentralization) → RC-B (veto counter-pressure type, legislative deadlock / forced negotiation). A structure where the veto is intentionally deployed as a means to overcome the lame duck.</span>
+</div>
+<div class="lb-row">
+<span class="lb-key">T_trigger Fuse Condition</span>
+<span class="lb-val mid">Stages 1–2 currently complete. If veto targets expand to bills directly impacting broad livelihoods such as healthcare, housing, and unemployment → Grouping of Republican defector lawmakers → Legislative deadlock becomes visible → Entry into the T_trigger pressure zone. Criteria for assessment in the first half of 2027.</span>
+</div>
+</div>
+ Λ¹² Substitution 
+<div class="lambda-box">
+<div class="lb-label">Λ¹² Country Analysis Substitution — §06 Comprehensive Measurement</div>
+<div class="lb-row"><span class="lb-key">UI Status</span><span class="lb-val warn">F(t) rising (grievance driving force increasing) / SE(t) weakening (state capacity decreasing) → UI positive direction confirmed.</span></div>
+<div class="lb-row"><span class="lb-key">P* Threshold</span><span class="lb-val mid">Below 0.446. No signs of military/police defections. Judicial resistance is confirmed, but not at the stage of halted enforcement.</span></div>
+<div class="lb-row"><span class="lb-key">Path</span><span class="lb-val warn">WD — Residual Contraction. Stage of substantive operational capacity contraction while maintaining regime form. The constitutional shell remains.</span></div>
+<div class="lb-row"><span class="lb-key">Lame Duck Confirmed</span><span class="lb-val warn">Early onset confirmed. −16%p in 20 months, reliance on executive orders, L_elite fissures, Iran War miscalculation. Structural combined factors.</span></div>
+</div>
+</div>
+ PPI Linkage Box 
+<div class="link-box">
+<div class="lb-label">Linked Research — Power Parasitism Index (PPI)</div>
+<p>The analysis of the parasitic structure in this report (§05) will be linked with the <strong>Power Parasitism Index (PPI)</strong> currently being researched in a separate session. Whether to link will be decided after Cheonghae's review.</p>
+</div>
+ ══════════════════════════════════════════════
+       §07 — Sources
+  ══════════════════════════════════════════════ 
+<div class="section">
+<div class="section-title">§07 · Data Sources — URL · Institution · Date</div>
+<ul class="source-list">
+<li><div class="src-num">[01]</div><div class="src-body"><div class="src-org">Reuters/Ipsos <span class="bias bias-n">Neutral</span></div><div class="src-url">https://www.ipsos.com/en-us/reuters-ipsos-core-political</div><div class="src-date">2025.01 ~ 2026.11 (continuously updated)</div></div></li>
+<li><div class="src-num">[02]</div><div class="src-body"><div class="src-org">Pew Research Center <span class="bias bias-n">Neutral</span></div><div class="src-url">https://www.pewresearch.org/?p=350953</div><div class="src-date">Surveyed 2026.07.06–12 / Published 2026.07</div></div></li>
+<li><div class="src-num">[03]</div><div class="src-body"><div class="src-org">Ballotpedia <span class="bias bias-n">Neutral</span></div><div class="src-url">https://news.ballotpedia.org/2026/02/04/trumps-ended-january-with-a-42-approval-rating/</div><div class="src-date">2026.02.04</div></div></li>
+<li><div class="src-num">[04]</div><div class="src-body"><div class="src-org">Al Jazeera <span class="bias bias-n">Neutral · Middle East perspective</span></div><div class="src-url">https://www.aljazeera.com/amp/news/2026/9/21/trumps-approval-rating-hits-record-low-amid-iran-war-economy-fallout</div><div class="src-date">2026.09.21</div></div></li>
+<li><div class="src-num">[05]</div><div class="src-body"><div class="src-org">Fox4 News <span class="bias bias-r">(Conservative leaning)</span></div><div class="src-url">https://www.fox4news.com/news/post-midterm-poll-trump-approval-rating.amp</div><div class="src-date">2026.11 (immediately after midterms)</div></div></li>
+<li><div class="src-num">[06]</div><div class="src-body"><div class="src-org">Bloomberg / American Presidency Project <span class="bias bias-n">Neutral</span></div><div class="src-url">https://www.bloomberg.com/features/2025-trump-executive-orders-actions/</div><div class="src-date">2025.04 (as of 100 days)</div></div></li>
+<li><div class="src-num">[07]</div><div class="src-body"><div class="src-org">Ballotpedia <span class="bias bias-n">Neutral</span></div><div class="src-url">https://ballotpedia.org/Donald_Trump%27s_executive_orders_and_actions,_2025-2026</div><div class="src-date">As of 2025.09.16 (continuously updated)</div></div></li>
+<li><div class="src-num">[08]</div><div class="src-body"><div class="src-org">PwC "America in Motion" <span class="bias bias-n">Neutral · Corporate perspective</span></div><div class="src-url">https://www.pwc.com/us/en/america-in-motion/latest-updates.html</div><div class="src-date">Continuously updated</div></div></li>
+<li><div class="src-num">[09]</div><div class="src-body"><div class="src-org">Business Standard <span class="bias bias-n">Neutral</span></div><div class="src-url">https://www.business-standard.com/world-news/trump-says-iran-war-is-effectively-over-how-the-conflict-unfolded-126111000144_1.html</div><div class="src-date">2026.11.10</div></div></li>
+<li><div class="src-num">[10]</div><div class="src-body"><div class="src-org">PolitiFact <span class="bias bias-l">(Center-Left Fact Check)</span></div><div class="src-url">https://www.politifact.com/article/2026/mar/30/Trump-Hegseth-Iran-war-timeline/</div><div class="src-date">2026.03.30</div></div></li>
+<li><div class="src-num">[11]</div><div class="src-body"><div class="src-org">ABC News / Good Morning America <span class="bias bias-l">(Center-Left leaning)</span></div><div class="src-url">https://www.goodmorningamerica.com/news/story/4-phases-iran-war-key-moments-start-epic-132703824</div><div class="src-date">2026.05.07</div></div></li>
+<li><div class="src-num">[12]</div><div class="src-body"><div class="src-org">Jewish Virtual Library <span class="bias bias-r">(Pro-Israel leaning)</span></div><div class="src-url">https://jewishvirtuallibrary.org/history-wing/israeli-history/wars-and-conflicts/the-us-israeli-joint-war-on-iran-operation-epic-fury-and-operation-roaring-lion</div><div class="src-date">2026 (continuously updated)</div></div></li>
+<li><div class="src-num">[13]</div><div class="src-body"><div class="src-org">CNN / KRDO <span class="bias bias-l">(Center-Left leaning)</span></div><div class="src-url">https://krdo.com/news/2026/11/09/pete-hegseth-fast-facts</div><div class="src-date">Last updated 2026.11.09</div></div></li>
+<li><div class="src-num">[14]</div><div class="src-body"><div class="src-org">ABC News / Good Morning America <span class="bias bias-l">(Center-Left leaning)</span></div><div class="src-url">https://www.goodmorningamerica.com/news/story/fbi-interview-woman-accused-pete-hegseth-sexual-assault-117648041</div><div class="src-date">2025.01 (during confirmation process)</div></div></li>
+<li><div class="src-num">[15]</div><div class="src-body"><div class="src-org">ABC7 / Associated Press <span class="bias bias-n">Neutral</span></div><div class="src-url">https://abc7news.com/post/pete-hegseth-faces-deepening-scrutiny-congress-boat-strikes/18246027/</div><div class="src-date">2025.12.03</div></div></li>
+<li><div class="src-num">[16]</div><div class="src-body"><div class="src-org">Forbes <span class="bias bias-n">Neutral · Economic perspective</span></div><div class="src-url">https://www.forbes.com.au/news/uncategorized/trump-approval-rating-tracker/</div><div class="src-date">As of 2026.03.24</div></div></li>
+<li><div class="src-num">[17]</div><div class="src-body"><div class="src-org">DLA Piper <span class="bias bias-n">Neutral · Legal perspective</span></div><div class="src-url">https://www.dlapiper.com/en-us/insights/publications/2025/01/trump-executive-orders</div><div class="src-date">Last updated 2026.10.22</div></div></li>
+</ul>
+<p style="font-size:12px;color:var(--subtext);margin-top:16px;">※ Bias labeling criteria: Based on AllSides and Ad Fontes Media evaluations and ownership structures. This is intended for readers' multi-source judgment, not to undermine data credibility.</p>
+</div>
+ ══════════════════════════════════════════════
+       CLOSING — Closing Aphorism Space (to be written by Cheonghae)
+  ══════════════════════════════════════════════ 
+<div class="closing-verse">
+<div class="cv-text">
+      The strongest and weakest aspect of democracy is the voting system.<br/>
+      The people represent their voice through voting, but depending on the disposition of the leader who gained that power, the people suffer once again and move to the opposite side.<br/>
+      This pattern has repeated in the past as well.<br/>
+      Though leaders may win the support of the people through favorable reviews from the media, the virtues and qualifications of a leader to shoulder the burden of the people's livelihood are woefully insufficient to be verified in a short election period.
+    </div>
+<div class="cv-attr">Cheonghae (Giseub Kim) · Everblue Sea Institute · 2026</div>
+</div>
+</div>
+<!-- FOOTER -->
+<footer>
+<p class="footer-slogan">"With the hope that humanity's experience and countless brilliant data may come together and be reborn as a wise light like the Milky Way!"</p>
+<p class="footer-meta">
+    Everblue Sea Institute · Author: Cheonghae (Giseub Kim) · Draft v3 · 2026-12-03<br/>
+    Analysis Framework: Λ¹² sociodynamics (SSRN 6632858) · Pending Cheonghae's Final Review Prior to Publication
+  </p>
+</footer>
+</body>
+</html>

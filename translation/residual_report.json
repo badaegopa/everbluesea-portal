@@ -10,6 +10,11 @@
   "hanja": 9
  },
  {
+  "file": "/engines/ui/book/UprisingBook_Vol2_AsiaPacific_20261014_EN.html",
+  "ko": 207,
+  "hanja": 602
+ },
+ {
   "file": "/nations/book/Lambda12_CountryBook_Vol5_SubSaharanAfrica_20261007_EN.html",
   "ko": 575,
   "hanja": 68
@@ -40,9 +45,24 @@
   "hanja": 32
  },
  {
+  "file": "/engines/ui/book/UprisingBook_Vol5_SubSaharanAfrica_20261014_EN.html",
+  "ko": 364,
+  "hanja": 6
+ },
+ {
   "file": "/nations/book/Lambda12_CountryBook_Vol4_MENA_20261007_EN.html",
   "ko": 311,
   "hanja": 24
+ },
+ {
+  "file": "/engines/axioms/통합논문_민중의튼튼함과국가의흡수력_v1_20261020_EN.html",
+  "ko": 305,
+  "hanja": 28
+ },
+ {
+  "file": "/engines/ui/book/UprisingBook_Vol6_Europe_20261014_EN.html",
+  "ko": 308,
+  "hanja": 6
  },
  {
   "file": "/nations/book/Lambda12_CountryBook_Vol3_SouthCentralAsia_20261007_EN.html",
@@ -50,19 +70,44 @@
   "hanja": 18
  },
  {
+  "file": "/engines/ui/book/UprisingBook_Vol4_MENA_20261014_EN.html",
+  "ko": 233,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/ui/book/UprisingBook_Vol7_Americas_20261014_EN.html",
+  "ko": 203,
+  "hanja": 6
+ },
+ {
+  "file": "/nations/europe/세르비아_정권교체_정밀분석_20261030_EN.html",
+  "ko": 180,
+  "hanja": 4
+ },
+ {
+  "file": "/engines/ui/book/UprisingBook_Vol3_SouthCentralAsia_20261014_EN.html",
+  "ko": 170,
+  "hanja": 8
+ },
+ {
   "file": "/nations/southeast-asia/v1.0_southeast-asia-1_20260428_EN.html",
   "ko": 153,
   "hanja": 2
  },
  {
+  "file": "/engines/opinion/청해칼럼_달콤함의대가_20261020_EN.html",
+  "ko": 140,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/opinion/청해칼럼_군대가거리로나올때_20261024_EN.html",
+  "ko": 139,
+  "hanja": 6
+ },
+ {
   "file": "/nations/southeast-asia/v1.0_southeast-asia-2_20260428_EN.html",
   "ko": 129,
   "hanja": 2
- },
- {
-  "file": "/nations/south-asia/아프가니스탄_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 122,
-  "hanja": 8
  },
  {
   "file": "/engines/opinion/인류의자원이동경로분석_원문보고서_20261008_EN.html",
@@ -85,9 +130,29 @@
   "hanja": 0
  },
  {
+  "file": "/engines/ui/top30/UI30_LBN_20261018_EN.html",
+  "ko": 91,
+  "hanja": 8
+ },
+ {
+  "file": "/engines/ui/top30/UI_Europe_Fiscal_War_20261021_EN.html",
+  "ko": 97,
+  "hanja": 0
+ },
+ {
+  "file": "/engines/ui/top30/UI30_SSD_20261018_EN.html",
+  "ko": 88,
+  "hanja": 8
+ },
+ {
   "file": "/nations/book/Lambda12_CountryBook_Vol1_Axioms_20261007_EN.html",
   "ko": 86,
   "hanja": 7
+ },
+ {
+  "file": "/engines/ui/book/UprisingBook_Vol1_Method_20261014_EN.html",
+  "ko": 86,
+  "hanja": 6
  },
  {
   "file": "/nations/northeast-asia/v9.12_northeast-asia_20260502_EN.html",
@@ -95,49 +160,9 @@
   "hanja": 2
  },
  {
-  "file": "/nations/americas/세인트빈센트그레나딘_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 83,
-  "hanja": 8
- },
- {
-  "file": "/nations/americas/베네수엘라_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 80,
-  "hanja": 8
- },
- {
   "file": "/nations/south-asia/v1.0_south-asia-1_20260429_EN.html",
   "ko": 86,
   "hanja": 2
- },
- {
-  "file": "/nations/central-asia/우즈베키스탄_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 80,
-  "hanja": 8
- },
- {
-  "file": "/nations/americas/트리니다드토바고_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 79,
-  "hanja": 8
- },
- {
-  "file": "/nations/americas/세인트키츠네비스_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 79,
-  "hanja": 8
- },
- {
-  "file": "/nations/americas/에콰도르_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 74,
-  "hanja": 12
- },
- {
-  "file": "/nations/central-asia/키르기스스탄_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 78,
-  "hanja": 10
- },
- {
-  "file": "/nations/oceania/호주_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 76,
-  "hanja": 10
  },
  {
   "file": "/engines/reverbant/REVERBANT_v1.1_final_theory_EN.html",
@@ -145,34 +170,9 @@
   "hanja": 6
  },
  {
-  "file": "/nations/americas/볼리비아_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 75,
-  "hanja": 10
- },
- {
   "file": "/nations/northeast-asia/v9.12_china_20260502_EN.html",
   "ko": 70,
   "hanja": 14
- },
- {
-  "file": "/nations/americas/콜롬비아_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 74,
-  "hanja": 10
- },
- {
-  "file": "/nations/americas/앤티가바부다_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 75,
-  "hanja": 8
- },
- {
-  "file": "/nations/americas/세인트루시아_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 75,
-  "hanja": 8
- },
- {
-  "file": "/nations/americas/엘살바도르_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 73,
-  "hanja": 10
  },
  {
   "file": "/nations/europe/v1.0_south-europe-1_20260429_EN.html",
@@ -180,69 +180,14 @@
   "hanja": 2
  },
  {
-  "file": "/nations/americas/코스타리카_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 73,
-  "hanja": 8
+  "file": "/engines/ui/top30/UI_US_Midterm_2026_20261024_EN.html",
+  "ko": 81,
+  "hanja": 0
  },
  {
-  "file": "/nations/americas/파라과이_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 71,
-  "hanja": 10
- },
- {
-  "file": "/nations/americas/아이티_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 72,
-  "hanja": 8
- },
- {
-  "file": "/nations/americas/캐나다_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 68,
-  "hanja": 12
- },
- {
-  "file": "/nations/americas/온두라스_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 71,
-  "hanja": 8
- },
- {
-  "file": "/nations/americas/자메이카_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 71,
-  "hanja": 8
- },
- {
-  "file": "/nations/americas/우루과이_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 71,
-  "hanja": 8
- },
- {
-  "file": "/nations/americas/칠레_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 70,
-  "hanja": 8
- },
- {
-  "file": "/nations/americas/쿠바_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 70,
-  "hanja": 8
- },
- {
-  "file": "/nations/americas/페루_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 70,
-  "hanja": 8
- },
- {
-  "file": "/nations/americas/벨리즈_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 69,
-  "hanja": 8
- },
- {
-  "file": "/nations/americas/파나마_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 69,
-  "hanja": 8
- },
- {
-  "file": "/nations/americas/수리남_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 69,
-  "hanja": 8
+  "file": "/engines/opinion/청해칼럼_노동의참됨에대하여_20261111_EN.html",
+  "ko": 76,
+  "hanja": 2
  },
  {
   "file": "/engines/lambda12/Lambda12_Validation_Report_v2_20260711_EN.html",
@@ -250,14 +195,14 @@
   "hanja": 6
  },
  {
-  "file": "/engines/bsli/BSLI_paper_v6.0_2026_EN.html",
-  "ko": 46,
-  "hanja": 31
- },
- {
   "file": "/engines/axioms/늘푸른바다_엔진총서_제1권_기초정본_v1.0_20260720_EN.html",
   "ko": 74,
   "hanja": 3
+ },
+ {
+  "file": "/engines/bsli/BSLI_paper_v6.0_2026_EN.html",
+  "ko": 46,
+  "hanja": 31
  },
  {
   "file": "/engines/reverbant/REVERBANT_KOR_USA_2026_EN.html",
@@ -270,9 +215,94 @@
   "hanja": 4
  },
  {
+  "file": "/nations/middle-east/아랍에미리트_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 60,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/central-asia/카자흐스탄_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 60,
+  "hanja": 6
+ },
+ {
   "file": "/engines/ppi/권력기생지수_종합보고서_v1_20261012_EN.html",
   "ko": 43,
   "hanja": 16
+ },
+ {
+  "file": "/nations/south-asia/부탄_절제된국가_단독편_20261019_EN.html",
+  "ko": 50,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/south-asia/아프가니스탄_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 46,
+  "hanja": 8
+ },
+ {
+  "file": "/engines/ui/top30/UI30_VEN_20261018_EN.html",
+  "ko": 46,
+  "hanja": 8
+ },
+ {
+  "file": "/engines/ui/top30/UI30_PRK_20261018_EN.html",
+  "ko": 45,
+  "hanja": 8
+ },
+ {
+  "file": "/engines/ui/top30/UI30_BGD_20261018_EN.html",
+  "ko": 44,
+  "hanja": 8
+ },
+ {
+  "file": "/engines/ui/top30/UI30_CAF_20261018_EN.html",
+  "ko": 43,
+  "hanja": 8
+ },
+ {
+  "file": "/engines/ui/top30/UI30_SOM_20261018_EN.html",
+  "ko": 43,
+  "hanja": 8
+ },
+ {
+  "file": "/engines/ui/top30/UI30_IRN_20261018_EN.html",
+  "ko": 42,
+  "hanja": 8
+ },
+ {
+  "file": "/engines/ui/top30/UI30_MMR_20261018_EN.html",
+  "ko": 42,
+  "hanja": 8
+ },
+ {
+  "file": "/engines/ui/top30/UI30_SYR_20261018_EN.html",
+  "ko": 42,
+  "hanja": 8
+ },
+ {
+  "file": "/engines/ui/top30/UI_SEA_Conflicts_20261026_EN.html",
+  "ko": 50,
+  "hanja": 0
+ },
+ {
+  "file": "/engines/ui/top30/UI30_TKM_20261018_EN.html",
+  "ko": 41,
+  "hanja": 8
+ },
+ {
+  "file": "/engines/ui/top30/UI30_COD_20261018_EN.html",
+  "ko": 41,
+  "hanja": 8
+ },
+ {
+  "file": "/engines/ui/top30/UI30_IRQ_20261018_EN.html",
+  "ko": 40,
+  "hanja": 8
+ },
+ {
+  "file": "/engines/ui/top30/UI30_AFG_20261018_EN.html",
+  "ko": 40,
+  "hanja": 8
  },
  {
   "file": "/nations/americas/Argentina_Lambda12v912_20260504_EN.html",
@@ -280,9 +310,1014 @@
   "hanja": 4
  },
  {
+  "file": "/engines/ui/top30/UI_Europe_Protest_Wave_20261023_EN.html",
+  "ko": 47,
+  "hanja": 0
+ },
+ {
+  "file": "/engines/ui/top30/UI30_SDN_20261018_EN.html",
+  "ko": 39,
+  "hanja": 8
+ },
+ {
+  "file": "/engines/ui/top30/UI30_GNB_20261018_EN.html",
+  "ko": 39,
+  "hanja": 8
+ },
+ {
+  "file": "/engines/ui/top30/UI30_MLI_20261018_EN.html",
+  "ko": 39,
+  "hanja": 8
+ },
+ {
+  "file": "/engines/opinion/UI_Trigger_Threshold_20261024_EN.html",
+  "ko": 44,
+  "hanja": 2
+ },
+ {
   "file": "/engines/bsli/주거금융화_BSLI_학술판_v6_20260930_EN.html",
   "ko": 23,
   "hanja": 23
+ },
+ {
+  "file": "/engines/ui/top30/UI30_GNQ_20261018_EN.html",
+  "ko": 38,
+  "hanja": 8
+ },
+ {
+  "file": "/engines/ui/top30/UI30_MOZ_20261018_EN.html",
+  "ko": 38,
+  "hanja": 8
+ },
+ {
+  "file": "/engines/ui/top30/UI30_NIC_20261018_EN.html",
+  "ko": 38,
+  "hanja": 8
+ },
+ {
+  "file": "/engines/ui/top30/UI30_ERI_20261018_EN.html",
+  "ko": 40,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/ui/top30/UI30_HTI_20261018_EN.html",
+  "ko": 40,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/ui/top30/UI30_ZWE_20261018_EN.html",
+  "ko": 38,
+  "hanja": 8
+ },
+ {
+  "file": "/engines/ui/top30/UI30_BDI_20261018_EN.html",
+  "ko": 37,
+  "hanja": 8
+ },
+ {
+  "file": "/engines/ui/top30/UI30_CMR_20261018_EN.html",
+  "ko": 37,
+  "hanja": 8
+ },
+ {
+  "file": "/engines/ui/top30/UI30_YEM_20261018_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/ui/top30/UI30_LBY_20261018_EN.html",
+  "ko": 37,
+  "hanja": 8
+ },
+ {
+  "file": "/engines/nci/countries/NCI_CHL_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_LUX_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_MNE_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_OMN_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_EST_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_ISL_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_SWZ_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_STP_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_DOM_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_FSM_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_SVN_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_GRD_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_GBR_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_GMB_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_IRL_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_MOZ_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_JOR_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_RUS_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_NER_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_ZWE_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_SEN_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_FIN_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_MHL_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_BEL_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_NIC_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_VUT_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_MKD_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_ESP_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_CRI_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_KWT_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_CYP_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_MWI_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_BRB_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_GHA_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_YEM_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_ARG_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_ZAF_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_BEN_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_GEO_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_ARM_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_BOL_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_IRN_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_MRT_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_EGY_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_PRT_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_GTM_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_AGO_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_KIR_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_BWA_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_PHL_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_KEN_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_VNM_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_PLW_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_UZB_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_GNQ_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_MLI_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_TJK_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_BHS_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_NZL_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_CHE_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_COG_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_ETH_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_DJI_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_SGP_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_BLZ_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_MMR_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_PAK_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_GAB_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_AND_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_SAU_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_CAN_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_ARE_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_HKG_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_PSE_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_LCA_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_LBY_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_IDN_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_DNK_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_PAN_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_TUR_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_MUS_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_AZE_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_PER_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_BDI_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_KAZ_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_MEX_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_NLD_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_TON_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_BHR_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_ZMB_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_SYC_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_GUY_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_SVK_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_CHN_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_ISR_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_NOR_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_GNB_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_MDG_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_HTI_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_MLT_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_URY_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_MAR_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_KOR_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_CAF_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_SLB_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_NGA_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_CPV_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_HND_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_SUR_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_COL_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_QAT_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_FJI_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_DMA_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_TTO_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_TLS_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_TUN_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_BFA_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_ALB_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_LSO_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_THA_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_BIH_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_IRQ_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_ECU_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_JAM_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_PRY_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_AUT_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_LVA_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_HUN_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_LKA_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_GRC_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_SWE_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_SDN_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_PNG_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_NAM_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_UGA_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_SSD_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_BLR_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_KGZ_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_ROU_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_XKX_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_ITA_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_BGR_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_IND_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_MNG_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_SMR_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_COD_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_HRV_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_SRB_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_TCD_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_COM_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_BTN_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_TUV_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_MDV_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_TZA_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_SLV_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_MDA_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_POL_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_DEU_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_SLE_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_VEN_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_NPL_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_TKM_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_CIV_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_WSM_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_AUS_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_UKR_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_TGO_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_BGD_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_RWA_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_MYS_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_FRA_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_SOM_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_KHM_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_DZA_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_LAO_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_BRA_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_JPN_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_AFG_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_USA_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_CMR_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_LBR_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_CZE_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_NRU_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_GIN_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_LBN_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/nci/countries/NCI_LTU_v1_20261017_EN.html",
+  "ko": 39,
+  "hanja": 6
  },
  {
   "file": "/engines/ui/uprising_tracker_EN.html",
@@ -290,8 +1325,53 @@
   "hanja": 2
  },
  {
-  "file": "/engines/ui/book/UprisingBook_Vol1_Method_20261014_EN.html",
-  "ko": 35,
+  "file": "/engines/ui/top30/UI30_COG_20261018_EN.html",
+  "ko": 36,
+  "hanja": 8
+ },
+ {
+  "file": "/engines/ui/top30/UI30_GIN_20261018_EN.html",
+  "ko": 36,
+  "hanja": 8
+ },
+ {
+  "file": "/engines/ui/top30/UI30_TCD_20261018_EN.html",
+  "ko": 36,
+  "hanja": 8
+ },
+ {
+  "file": "/engines/nci/NCI_정밀보고서_v1_20261017_EN.html",
+  "ko": 37,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/ui/top30/UI_SEA_Conflicts_20261023_EN.html",
+  "ko": 40,
+  "hanja": 2
+ },
+ {
+  "file": "/engines/ui/top30/UI30_Hub_20261018_EN.html",
+  "ko": 30,
+  "hanja": 8
+ },
+ {
+  "file": "/engines/ui/top30/UI_GenZ_Nepo_GDELT_Addendum_20261019_EN.html",
+  "ko": 30,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/ui/top30/UI30_Sensitivity_20261019_EN.html",
+  "ko": 30,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/ui/top30/UI_Europe_Protest_Field_Log_EN.html",
+  "ko": 30,
+  "hanja": 6
+ },
+ {
+  "file": "/engines/ui/acled/ACLED_Global_Unrest_v1_20261018_EN.html",
+  "ko": 30,
   "hanja": 6
  },
  {
@@ -315,6 +1395,26 @@
   "hanja": 4
  },
  {
+  "file": "/engines/ui/top30/UI_GenZ_AuxObservation_20261019_EN.html",
+  "ko": 30,
+  "hanja": 4
+ },
+ {
+  "file": "/engines/bsli/middle-east/아르메니아_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 12,
+  "hanja": 22
+ },
+ {
+  "file": "/engines/bsli/africa/토고_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 9,
+  "hanja": 25
+ },
+ {
+  "file": "/engines/bsli/europe/벨라루스_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 11,
+  "hanja": 23
+ },
+ {
   "file": "/engines/bsli/americas/우루과이_BSLI_기초생활분석보고서_20261014_EN.html",
   "ko": 11,
   "hanja": 23
@@ -325,19 +1425,9 @@
   "hanja": 23
  },
  {
-  "file": "/engines/bsli/middle-east/아르메니아_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 12,
-  "hanja": 22
- },
- {
-  "file": "/engines/bsli/europe/벨라루스_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 11,
+  "file": "/engines/bsli/africa/르완다_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 10,
   "hanja": 23
- },
- {
-  "file": "/engines/bsli/africa/토고_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 9,
-  "hanja": 25
  },
  {
   "file": "/engines/bsli/central-asia/타지키스탄_BSLI_기초생활분석보고서_20261014_EN.html",
@@ -345,19 +1435,9 @@
   "hanja": 21
  },
  {
-  "file": "/engines/bsli/africa/르완다_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 10,
-  "hanja": 23
- },
- {
-  "file": "/engines/bsli/africa/부르키나파소_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 13,
-  "hanja": 18
- },
- {
-  "file": "/engines/bsli/africa/레소토_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 10,
-  "hanja": 21
+  "file": "/engines/ui/acled/UI_World_Unrest_Observation_20261112_EN.html",
+  "ko": 26,
+  "hanja": 6
  },
  {
   "file": "/engines/bsli/africa/지부티_BSLI_기초생활분석보고서_20261014_EN.html",
@@ -365,9 +1445,29 @@
   "hanja": 21
  },
  {
+  "file": "/engines/bsli/africa/레소토_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 10,
+  "hanja": 21
+ },
+ {
+  "file": "/engines/bsli/africa/부르키나파소_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 13,
+  "hanja": 18
+ },
+ {
   "file": "/nations/middle-east/MiddleEast_Regional_Lambda12v914_20260506_EN.html",
   "ko": 26,
   "hanja": 4
+ },
+ {
+  "file": "/engines/bsli/africa/가나_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 9,
+  "hanja": 21
+ },
+ {
+  "file": "/engines/bsli/africa/남아프리카공화국_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 15,
+  "hanja": 15
  },
  {
   "file": "/engines/bsli/americas/엘살바도르_BSLI_기초생활분석보고서_20261014_EN.html",
@@ -385,16 +1485,6 @@
   "hanja": 18
  },
  {
-  "file": "/engines/bsli/africa/가나_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 9,
-  "hanja": 21
- },
- {
-  "file": "/engines/bsli/africa/남아프리카공화국_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 15,
-  "hanja": 15
- },
- {
   "file": "/nations/americas/LatAm_2nd_Series_Lambda12v912_20260504_EN.html",
   "ko": 25,
   "hanja": 4
@@ -405,9 +1495,24 @@
   "hanja": 4
  },
  {
+  "file": "/engines/bsli/africa/에티오피아_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 12,
+  "hanja": 17
+ },
+ {
+  "file": "/engines/bsli/africa/라이베리아_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 12,
+  "hanja": 17
+ },
+ {
   "file": "/engines/bsli/south-asia/방글라데시_BSLI_기초생활분석보고서_20261014_EN.html",
   "ko": 12,
   "hanja": 17
+ },
+ {
+  "file": "/engines/bsli/europe/아일랜드_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 11,
+  "hanja": 18
  },
  {
   "file": "/engines/bsli/europe/리투아니아_BSLI_기초생활분석보고서_20261014_EN.html",
@@ -420,49 +1525,39 @@
   "hanja": 18
  },
  {
-  "file": "/engines/bsli/europe/아일랜드_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 11,
-  "hanja": 18
- },
- {
   "file": "/engines/bsli/europe/슬로바키아_BSLI_기초생활분석보고서_20261014_EN.html",
   "ko": 12,
   "hanja": 17
  },
  {
-  "file": "/engines/bsli/africa/라이베리아_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 12,
-  "hanja": 17
- },
- {
-  "file": "/engines/bsli/africa/에티오피아_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 12,
-  "hanja": 17
- },
- {
-  "file": "/engines/bsli/americas/코스타리카_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 12,
-  "hanja": 16
- },
- {
-  "file": "/engines/bsli/americas/콜롬비아_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 11,
-  "hanja": 17
- },
- {
-  "file": "/engines/bsli/americas/도미니카공화국_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 14,
-  "hanja": 14
- },
- {
-  "file": "/engines/bsli/southeast-asia/필리핀_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 10,
-  "hanja": 18
- },
- {
   "file": "/engines/bsli/middle-east/이스라엘_BSLI_기초생활분석보고서_20261014_EN.html",
   "ko": 11,
   "hanja": 17
+ },
+ {
+  "file": "/engines/bsli/middle-east/튀르키예_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 11,
+  "hanja": 17
+ },
+ {
+  "file": "/engines/bsli/africa/모잠비크_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 11,
+  "hanja": 17
+ },
+ {
+  "file": "/engines/bsli/africa/베냉_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 9,
+  "hanja": 19
+ },
+ {
+  "file": "/engines/bsli/africa/탄자니아_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 11,
+  "hanja": 17
+ },
+ {
+  "file": "/engines/bsli/africa/나이지리아_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 12,
+  "hanja": 16
  },
  {
   "file": "/engines/bsli/europe/북마케도니아_BSLI_기초생활분석보고서_20261014_EN.html",
@@ -480,34 +1575,104 @@
   "hanja": 17
  },
  {
-  "file": "/engines/bsli/europe/우크라이나_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 12,
-  "hanja": 16
- },
- {
   "file": "/engines/bsli/europe/독일_BSLI_기초생활분석보고서_20261014_EN.html",
   "ko": 9,
   "hanja": 19
  },
  {
-  "file": "/engines/bsli/africa/탄자니아_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 11,
-  "hanja": 17
- },
- {
-  "file": "/engines/bsli/africa/베냉_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 9,
-  "hanja": 19
- },
- {
-  "file": "/engines/bsli/africa/모잠비크_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 11,
-  "hanja": 17
- },
- {
-  "file": "/engines/bsli/africa/나이지리아_BSLI_기초생활분석보고서_20261014_EN.html",
+  "file": "/engines/bsli/europe/우크라이나_BSLI_기초생활분석보고서_20261014_EN.html",
   "ko": 12,
   "hanja": 16
+ },
+ {
+  "file": "/engines/bsli/americas/코스타리카_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 12,
+  "hanja": 16
+ },
+ {
+  "file": "/engines/bsli/americas/도미니카공화국_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 14,
+  "hanja": 14
+ },
+ {
+  "file": "/engines/bsli/americas/콜롬비아_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 11,
+  "hanja": 17
+ },
+ {
+  "file": "/engines/bsli/southeast-asia/필리핀_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 10,
+  "hanja": 18
+ },
+ {
+  "file": "/engines/bsli/middle-east/아랍에미리트_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 13,
+  "hanja": 14
+ },
+ {
+  "file": "/engines/bsli/africa/말라위_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 10,
+  "hanja": 17
+ },
+ {
+  "file": "/engines/bsli/africa/코트디부아르_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 13,
+  "hanja": 14
+ },
+ {
+  "file": "/engines/bsli/africa/나미비아_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 11,
+  "hanja": 16
+ },
+ {
+  "file": "/engines/bsli/africa/시에라리온_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 12,
+  "hanja": 15
+ },
+ {
+  "file": "/engines/bsli/africa/카메룬_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 10,
+  "hanja": 17
+ },
+ {
+  "file": "/engines/bsli/africa/코모로_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 10,
+  "hanja": 17
+ },
+ {
+  "file": "/engines/bsli/europe/크로아티아_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 12,
+  "hanja": 15
+ },
+ {
+  "file": "/engines/bsli/europe/러시아_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 10,
+  "hanja": 17
+ },
+ {
+  "file": "/engines/bsli/europe/폴란드_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 10,
+  "hanja": 17
+ },
+ {
+  "file": "/engines/bsli/europe/룩셈부르크_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 12,
+  "hanja": 15
+ },
+ {
+  "file": "/engines/bsli/europe/프랑스_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 10,
+  "hanja": 17
+ },
+ {
+  "file": "/engines/bsli/europe/아이슬란드_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 12,
+  "hanja": 15
+ },
+ {
+  "file": "/engines/bsli/europe/오스트리아_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 12,
+  "hanja": 15
  },
  {
   "file": "/engines/bsli/northeast-asia/몽골_BSLI_기초생활분석보고서_20261014_EN.html",
@@ -540,104 +1705,9 @@
   "hanja": 14
  },
  {
-  "file": "/engines/bsli/middle-east/아랍에미리트_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 13,
-  "hanja": 14
- },
- {
-  "file": "/engines/bsli/middle-east/튀르키예_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 11,
-  "hanja": 16
- },
- {
-  "file": "/engines/bsli/europe/크로아티아_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 12,
-  "hanja": 15
- },
- {
-  "file": "/engines/bsli/europe/오스트리아_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 12,
-  "hanja": 15
- },
- {
-  "file": "/engines/bsli/europe/아이슬란드_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 12,
-  "hanja": 15
- },
- {
-  "file": "/engines/bsli/europe/룩셈부르크_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 12,
-  "hanja": 15
- },
- {
-  "file": "/engines/bsli/europe/폴란드_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 10,
-  "hanja": 17
- },
- {
-  "file": "/engines/bsli/europe/프랑스_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 10,
-  "hanja": 17
- },
- {
-  "file": "/engines/bsli/africa/코모로_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 10,
-  "hanja": 17
- },
- {
-  "file": "/engines/bsli/africa/시에라리온_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 12,
-  "hanja": 15
- },
- {
-  "file": "/engines/bsli/africa/말라위_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 10,
-  "hanja": 17
- },
- {
-  "file": "/engines/bsli/africa/코트디부아르_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 13,
-  "hanja": 14
- },
- {
-  "file": "/engines/bsli/africa/나미비아_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 11,
-  "hanja": 16
- },
- {
-  "file": "/engines/bsli/africa/카메룬_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 10,
-  "hanja": 17
- },
- {
   "file": "/nations/americas/LatAm_4th_SmallStates_Lambda12v912_20260504_EN.html",
   "ko": 21,
   "hanja": 5
- },
- {
-  "file": "/engines/bsli/americas/파라과이_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 11,
-  "hanja": 15
- },
- {
-  "file": "/engines/bsli/americas/파나마_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 10,
-  "hanja": 16
- },
- {
-  "file": "/engines/bsli/south-asia/파키스탄_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 11,
-  "hanja": 15
- },
- {
-  "file": "/engines/bsli/south-asia/스리랑카_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 11,
-  "hanja": 15
- },
- {
-  "file": "/engines/bsli/southeast-asia/말레이시아_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 12,
-  "hanja": 14
  },
  {
   "file": "/engines/bsli/middle-east/이집트_BSLI_기초생활분석보고서_20261014_EN.html",
@@ -645,37 +1715,7 @@
   "hanja": 16
  },
  {
-  "file": "/engines/bsli/europe/키프로스_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 11,
-  "hanja": 15
- },
- {
-  "file": "/engines/bsli/europe/몰도바_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 10,
-  "hanja": 16
- },
- {
-  "file": "/engines/bsli/europe/체코_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 9,
-  "hanja": 17
- },
- {
-  "file": "/engines/bsli/europe/에스토니아_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 12,
-  "hanja": 14
- },
- {
-  "file": "/engines/bsli/europe/슬로베니아_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 12,
-  "hanja": 14
- },
- {
-  "file": "/engines/bsli/europe/러시아_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 10,
-  "hanja": 16
- },
- {
-  "file": "/engines/bsli/africa/모리셔스_BSLI_기초생활분석보고서_20261014_EN.html",
+  "file": "/engines/bsli/africa/모리타니_BSLI_기초생활분석보고서_20261014_EN.html",
   "ko": 11,
   "hanja": 15
  },
@@ -695,17 +1735,72 @@
   "hanja": 14
  },
  {
-  "file": "/engines/bsli/africa/모리타니_BSLI_기초생활분석보고서_20261014_EN.html",
+  "file": "/engines/bsli/africa/모리셔스_BSLI_기초생활분석보고서_20261014_EN.html",
   "ko": 11,
   "hanja": 15
  },
  {
-  "file": "/engines/bsli/southeast-asia/베트남_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 10,
+  "file": "/engines/bsli/south-asia/파키스탄_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 11,
   "hanja": 15
  },
  {
-  "file": "/engines/bsli/southeast-asia/미얀마_BSLI_기초생활분석보고서_20261014_EN.html",
+  "file": "/engines/bsli/south-asia/스리랑카_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 11,
+  "hanja": 15
+ },
+ {
+  "file": "/engines/bsli/europe/에스토니아_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 12,
+  "hanja": 14
+ },
+ {
+  "file": "/engines/bsli/europe/키프로스_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 11,
+  "hanja": 15
+ },
+ {
+  "file": "/engines/bsli/europe/슬로베니아_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 12,
+  "hanja": 14
+ },
+ {
+  "file": "/engines/bsli/europe/몰도바_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 10,
+  "hanja": 16
+ },
+ {
+  "file": "/engines/bsli/europe/체코_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 9,
+  "hanja": 17
+ },
+ {
+  "file": "/engines/bsli/americas/파나마_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 10,
+  "hanja": 16
+ },
+ {
+  "file": "/engines/bsli/americas/파라과이_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 11,
+  "hanja": 15
+ },
+ {
+  "file": "/engines/bsli/southeast-asia/말레이시아_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 12,
+  "hanja": 14
+ },
+ {
+  "file": "/nations/south-asia/스리랑카_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 15,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/oceania/호주_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 15,
+  "hanja": 10
+ },
+ {
+  "file": "/engines/bsli/middle-east/조지아_BSLI_기초생활분석보고서_20261014_EN.html",
   "ko": 10,
   "hanja": 15
  },
@@ -715,57 +1810,7 @@
   "hanja": 15
  },
  {
-  "file": "/engines/bsli/middle-east/조지아_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 10,
-  "hanja": 15
- },
- {
-  "file": "/engines/bsli/oceania/미크로네시아_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 15,
-  "hanja": 10
- },
- {
-  "file": "/engines/bsli/europe/노르웨이_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 11,
-  "hanja": 14
- },
- {
-  "file": "/engines/bsli/europe/알바니아_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 11,
-  "hanja": 14
- },
- {
-  "file": "/engines/bsli/europe/포르투갈_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 11,
-  "hanja": 14
- },
- {
-  "file": "/engines/bsli/europe/라트비아_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 11,
-  "hanja": 14
- },
- {
-  "file": "/engines/bsli/europe/이탈리아_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 11,
-  "hanja": 14
- },
- {
-  "file": "/engines/bsli/europe/벨기에_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 10,
-  "hanja": 15
- },
- {
-  "file": "/engines/bsli/europe/불가리아_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 11,
-  "hanja": 14
- },
- {
-  "file": "/engines/bsli/europe/덴마크_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 10,
-  "hanja": 15
- },
- {
-  "file": "/engines/bsli/europe/스페인_BSLI_기초생활분석보고서_20261014_EN.html",
+  "file": "/engines/bsli/africa/감비아_BSLI_기초생활분석보고서_20261014_EN.html",
   "ko": 10,
   "hanja": 15
  },
@@ -775,14 +1820,14 @@
   "hanja": 15
  },
  {
-  "file": "/engines/bsli/africa/말리_BSLI_기초생활분석보고서_20261014_EN.html",
+  "file": "/engines/bsli/africa/케냐_BSLI_기초생활분석보고서_20261014_EN.html",
   "ko": 9,
   "hanja": 16
  },
  {
-  "file": "/engines/bsli/africa/잠비아_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 10,
-  "hanja": 15
+  "file": "/engines/bsli/africa/말리_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 9,
+  "hanja": 16
  },
  {
   "file": "/engines/bsli/africa/세네갈_BSLI_기초생활분석보고서_20261014_EN.html",
@@ -790,12 +1835,67 @@
   "hanja": 15
  },
  {
-  "file": "/engines/bsli/africa/케냐_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 9,
-  "hanja": 16
+  "file": "/engines/bsli/africa/잠비아_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 10,
+  "hanja": 15
  },
  {
-  "file": "/engines/bsli/africa/감비아_BSLI_기초생활분석보고서_20261014_EN.html",
+  "file": "/engines/bsli/europe/라트비아_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 11,
+  "hanja": 14
+ },
+ {
+  "file": "/engines/bsli/europe/노르웨이_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 11,
+  "hanja": 14
+ },
+ {
+  "file": "/engines/bsli/europe/벨기에_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 10,
+  "hanja": 15
+ },
+ {
+  "file": "/engines/bsli/europe/스페인_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 10,
+  "hanja": 15
+ },
+ {
+  "file": "/engines/bsli/europe/덴마크_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 10,
+  "hanja": 15
+ },
+ {
+  "file": "/engines/bsli/europe/불가리아_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 11,
+  "hanja": 14
+ },
+ {
+  "file": "/engines/bsli/europe/포르투갈_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 11,
+  "hanja": 14
+ },
+ {
+  "file": "/engines/bsli/europe/알바니아_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 11,
+  "hanja": 14
+ },
+ {
+  "file": "/engines/bsli/europe/이탈리아_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 11,
+  "hanja": 14
+ },
+ {
+  "file": "/engines/bsli/oceania/미크로네시아_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 15,
+  "hanja": 10
+ },
+ {
+  "file": "/engines/bsli/southeast-asia/미얀마_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 10,
+  "hanja": 15
+ },
+ {
+  "file": "/engines/bsli/southeast-asia/베트남_BSLI_기초생활분석보고서_20261014_EN.html",
   "ko": 10,
   "hanja": 15
  },
@@ -805,27 +1905,32 @@
   "hanja": 2
  },
  {
-  "file": "/engines/bsli/northeast-asia/일본_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 0,
-  "hanja": 24
+  "file": "/engines/bsli/middle-east/이란_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 5,
+  "hanja": 19
  },
  {
-  "file": "/engines/bsli/americas/미국_BSLI_기초생활분석보고서_20261014_EN.html",
+  "file": "/engines/bsli/africa/기니_BSLI_기초생활분석보고서_20261014_EN.html",
   "ko": 9,
   "hanja": 15
  },
  {
-  "file": "/engines/bsli/americas/캐나다_BSLI_기초생활분석보고서_20261014_EN.html",
+  "file": "/engines/bsli/africa/수단_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 9,
+  "hanja": 15
+ },
+ {
+  "file": "/engines/bsli/africa/우간다_BSLI_기초생활분석보고서_20261014_EN.html",
   "ko": 10,
   "hanja": 14
  },
  {
-  "file": "/engines/bsli/americas/세인트루시아_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 13,
-  "hanja": 11
+  "file": "/engines/bsli/africa/앙골라_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 10,
+  "hanja": 14
  },
  {
-  "file": "/engines/bsli/americas/페루_BSLI_기초생활분석보고서_20261014_EN.html",
+  "file": "/engines/bsli/south-asia/부탄_BSLI_기초생활분석보고서_20261014_EN.html",
   "ko": 9,
   "hanja": 15
  },
@@ -835,29 +1940,9 @@
   "hanja": 15
  },
  {
-  "file": "/engines/bsli/southeast-asia/라오스_BSLI_기초생활분석보고서_20261014_EN.html",
+  "file": "/engines/bsli/europe/스위스_BSLI_기초생활분석보고서_20261014_EN.html",
   "ko": 10,
   "hanja": 14
- },
- {
-  "file": "/engines/bsli/southeast-asia/태국_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 9,
-  "hanja": 15
- },
- {
-  "file": "/engines/bsli/middle-east/이란_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 5,
-  "hanja": 19
- },
- {
-  "file": "/engines/bsli/oceania/피지_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 9,
-  "hanja": 15
- },
- {
-  "file": "/engines/bsli/oceania/호주_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 9,
-  "hanja": 15
  },
  {
   "file": "/engines/bsli/europe/핀란드_BSLI_기초생활분석보고서_20261014_EN.html",
@@ -870,24 +1955,54 @@
   "hanja": 14
  },
  {
-  "file": "/engines/bsli/europe/스위스_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 10,
-  "hanja": 14
- },
- {
-  "file": "/engines/bsli/africa/앙골라_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 10,
-  "hanja": 14
- },
- {
-  "file": "/engines/bsli/africa/우간다_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 10,
-  "hanja": 14
- },
- {
-  "file": "/engines/bsli/africa/수단_BSLI_기초생활분석보고서_20261014_EN.html",
+  "file": "/engines/bsli/oceania/피지_BSLI_기초생활분석보고서_20261014_EN.html",
   "ko": 9,
   "hanja": 15
+ },
+ {
+  "file": "/engines/bsli/oceania/호주_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 9,
+  "hanja": 15
+ },
+ {
+  "file": "/engines/bsli/northeast-asia/일본_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 0,
+  "hanja": 24
+ },
+ {
+  "file": "/engines/bsli/americas/미국_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 9,
+  "hanja": 15
+ },
+ {
+  "file": "/engines/bsli/americas/칠레_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 9,
+  "hanja": 15
+ },
+ {
+  "file": "/engines/bsli/americas/세인트루시아_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 13,
+  "hanja": 11
+ },
+ {
+  "file": "/engines/bsli/americas/페루_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 9,
+  "hanja": 15
+ },
+ {
+  "file": "/engines/bsli/americas/캐나다_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 10,
+  "hanja": 14
+ },
+ {
+  "file": "/engines/bsli/southeast-asia/태국_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 9,
+  "hanja": 15
+ },
+ {
+  "file": "/engines/bsli/southeast-asia/라오스_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 10,
+  "hanja": 14
  },
  {
   "file": "/nations/africa/에티오피아_Λ12_비교분석보고서_20261013_EN.html",
@@ -900,34 +2015,9 @@
   "hanja": 8
  },
  {
-  "file": "/engines/bsli/americas/칠레_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 9,
-  "hanja": 14
- },
- {
-  "file": "/engines/bsli/americas/브라질_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 0,
-  "hanja": 23
- },
- {
-  "file": "/engines/bsli/south-asia/부탄_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 9,
-  "hanja": 14
- },
- {
-  "file": "/engines/bsli/oceania/사모아_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 10,
-  "hanja": 13
- },
- {
-  "file": "/engines/bsli/europe/몰타_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 9,
-  "hanja": 14
- },
- {
-  "file": "/engines/bsli/africa/가봉_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 9,
-  "hanja": 14
+  "file": "/nations/southeast-asia/베트남_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 13,
+  "hanja": 10
  },
  {
   "file": "/engines/bsli/africa/세이셸_BSLI_기초생활분석보고서_20261014_EN.html",
@@ -940,14 +2030,24 @@
   "hanja": 11
  },
  {
+  "file": "/engines/bsli/africa/가봉_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 9,
+  "hanja": 14
+ },
+ {
   "file": "/engines/bsli/africa/차드_BSLI_기초생활분석보고서_20261014_EN.html",
   "ko": 9,
   "hanja": 14
  },
  {
-  "file": "/engines/bsli/africa/기니_BSLI_기초생활분석보고서_20261014_EN.html",
+  "file": "/engines/bsli/europe/몰타_BSLI_기초생활분석보고서_20261014_EN.html",
   "ko": 9,
   "hanja": 14
+ },
+ {
+  "file": "/engines/bsli/oceania/사모아_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 10,
+  "hanja": 13
  },
  {
   "file": "/nations/africa/남아프리카공화국_Λ12_비교분석보고서_20261013_EN.html",
@@ -955,9 +2055,9 @@
   "hanja": 8
  },
  {
-  "file": "/engines/bsli/oceania/통가_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 9,
-  "hanja": 13
+  "file": "/nations/south-asia/파키스탄_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 12,
+  "hanja": 10
  },
  {
   "file": "/engines/bsli/europe/몬테네그로_BSLI_기초생활분석보고서_20261014_EN.html",
@@ -965,14 +2065,9 @@
   "hanja": 10
  },
  {
-  "file": "/nations/americas/도미니카공화국_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 13,
-  "hanja": 8
- },
- {
-  "file": "/nations/southeast-asia/라오스_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 17,
-  "hanja": 4
+  "file": "/engines/bsli/oceania/통가_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 9,
+  "hanja": 13
  },
  {
   "file": "/nations/africa/말리_Λ12_비교분석보고서_20261013_EN.html",
@@ -980,9 +2075,34 @@
   "hanja": 12
  },
  {
-  "file": "/engines/bsli/southeast-asia/동티모르_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 11,
-  "hanja": 10
+  "file": "/nations/south-asia/네팔_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 13,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/americas/베네수엘라_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 13,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/americas/도미니카공화국_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 13,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/americas/에콰도르_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 9,
+  "hanja": 12
+ },
+ {
+  "file": "/nations/central-asia/키르기스스탄_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 13,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/southeast-asia/라오스_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 17,
+  "hanja": 4
  },
  {
   "file": "/engines/bsli/middle-east/모로코_BSLI_기초생활분석보고서_20261014_EN.html",
@@ -1000,6 +2120,16 @@
   "hanja": 10
  },
  {
+  "file": "/engines/bsli/southeast-asia/동티모르_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 11,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/americas/볼리비아_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 10,
+  "hanja": 10
+ },
+ {
   "file": "/nations/americas/미국_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 10,
   "hanja": 10
@@ -1008,6 +2138,31 @@
   "file": "/engines/bsli/europe/코소보_BSLI_기초생활분석보고서_20261014_EN.html",
   "ko": 10,
   "hanja": 10
+ },
+ {
+  "file": "/engines/bsli/americas/브라질_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 0,
+  "hanja": 20
+ },
+ {
+  "file": "/nations/middle-east/튀르키예_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 9,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/middle-east/예멘_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 9,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/middle-east/튀니지_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 9,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/africa/소말리아_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 11,
+  "hanja": 8
  },
  {
   "file": "/nations/africa/탄자니아_Λ12_비교분석보고서_20261013_EN.html",
@@ -1020,12 +2175,42 @@
   "hanja": 8
  },
  {
-  "file": "/nations/africa/소말리아_Λ12_비교분석보고서_20261013_EN.html",
+  "file": "/nations/europe/독일_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 11,
   "hanja": 8
  },
  {
-  "file": "/nations/americas/엘살바도르_Λ12_비교분석보고서_20261013_EN.html",
+  "file": "/nations/europe/이탈리아_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 9,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/europe/프랑스_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 9,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/europe/폴란드_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 9,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/americas/콜롬비아_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 9,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/middle-east/모로코_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 8,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/africa/세이셸_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 12,
+  "hanja": 6
+ },
+ {
+  "file": "/nations/africa/르완다_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 6,
   "hanja": 12
  },
@@ -1035,37 +2220,37 @@
   "hanja": 2
  },
  {
-  "file": "/nations/africa/르완다_Λ12_비교분석보고서_20261013_EN.html",
+  "file": "/nations/americas/캐나다_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 6,
   "hanja": 12
  },
  {
-  "file": "/nations/africa/세이셸_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 12,
+  "file": "/nations/southeast-asia/브루나이_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 10,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/middle-east/이집트_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 11,
   "hanja": 6
  },
  {
-  "file": "/nations/americas/아이티_Λ12_비교분석보고서_20261013_EN.html",
+  "file": "/nations/middle-east/팔레스타인_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 7,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/middle-east/이스라엘_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 7,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/middle-east/레바논_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 9,
   "hanja": 8
  },
  {
-  "file": "/nations/americas/칠레_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 9,
-  "hanja": 8
- },
- {
-  "file": "/nations/americas/쿠바_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 9,
-  "hanja": 8
- },
- {
-  "file": "/nations/americas/페루_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 9,
-  "hanja": 8
- },
- {
-  "file": "/nations/central-asia/우즈베키스탄_Λ12_비교분석보고서_20261013_EN.html",
+  "file": "/nations/middle-east/이라크_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 9,
   "hanja": 8
  },
@@ -1075,22 +2260,22 @@
   "hanja": 4
  },
  {
-  "file": "/nations/middle-east/이집트_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 11,
-  "hanja": 6
- },
- {
-  "file": "/nations/middle-east/아랍에미리트_Λ12_비교분석보고서_20261013_EN.html",
+  "file": "/nations/africa/수단_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 9,
   "hanja": 8
  },
  {
-  "file": "/nations/africa/니제르_Λ12_비교분석보고서_20261013_EN.html",
+  "file": "/nations/africa/케냐_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 9,
   "hanja": 8
  },
  {
   "file": "/nations/africa/잠비아_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 9,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/africa/니제르_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 9,
   "hanja": 8
  },
@@ -1105,22 +2290,62 @@
   "hanja": 8
  },
  {
-  "file": "/nations/africa/케냐_Λ12_비교분석보고서_20261013_EN.html",
+  "file": "/nations/europe/세르비아_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 9,
   "hanja": 8
  },
  {
-  "file": "/nations/africa/수단_Λ12_비교분석보고서_20261013_EN.html",
+  "file": "/nations/europe/몰도바_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 9,
   "hanja": 8
  },
  {
-  "file": "/nations/americas/과테말라_Λ12_비교분석보고서_20261013_EN.html",
+  "file": "/nations/europe/슬로바키아_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 9,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/northeast-asia/몽골_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 7,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/americas/쿠바_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 9,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/americas/칠레_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 9,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/americas/페루_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 9,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/americas/아이티_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 9,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/central-asia/우즈베키스탄_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 9,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/middle-east/사우디아라비아_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 8,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/middle-east/아르메니아_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 6,
   "hanja": 10
  },
  {
-  "file": "/nations/africa/부룬디_Λ12_비교분석보고서_20261013_EN.html",
+  "file": "/nations/middle-east/조지아_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 6,
   "hanja": 10
  },
@@ -1130,9 +2355,134 @@
   "hanja": 10
  },
  {
-  "file": "/engines/bsli/northeast-asia/대한민국_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 0,
-  "hanja": 16
+  "file": "/nations/africa/부룬디_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/south-asia/부탄_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/europe/아일랜드_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/europe/알바니아_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/europe/스페인_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 8,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/europe/체코_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/europe/핀란드_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/europe/에스토니아_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/europe/아이슬란드_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/europe/크로아티아_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/europe/러시아_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 8,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/europe/슬로베니아_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/europe/포르투갈_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/europe/우크라이나_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/europe/오스트리아_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/europe/키프로스_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/oceania/미크로네시아연방_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/oceania/바누아투_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/oceania/사모아_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/oceania/통가_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/oceania/피지_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/americas/과테말라_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/americas/엘살바도르_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/americas/파라과이_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/central-asia/타지키스탄_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 10
+ },
+ {
+  "file": "/nations/southeast-asia/말레이시아_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 10
  },
  {
   "file": "/engines/bsli/europe/헝가리_BSLI_기초생활분석보고서_20261014_EN.html",
@@ -1140,19 +2490,9 @@
   "hanja": 16
  },
  {
-  "file": "/nations/south-asia/방글라데시_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 11,
-  "hanja": 4
- },
- {
-  "file": "/nations/central-asia/카자흐스탄_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 9,
-  "hanja": 6
- },
- {
-  "file": "/nations/southeast-asia/미얀마_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 11,
-  "hanja": 4
+  "file": "/engines/bsli/northeast-asia/대한민국_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 0,
+  "hanja": 16
  },
  {
   "file": "/nations/middle-east/시리아_Λ12_비교분석보고서_20261013_EN.html",
@@ -1160,17 +2500,22 @@
   "hanja": 4
  },
  {
-  "file": "/engines/bsli/americas/멕시코_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 0,
-  "hanja": 15
+  "file": "/nations/south-asia/방글라데시_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 11,
+  "hanja": 4
+ },
+ {
+  "file": "/nations/northeast-asia/홍콩_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 9
+ },
+ {
+  "file": "/nations/southeast-asia/미얀마_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 11,
+  "hanja": 4
  },
  {
   "file": "/engines/bsli/south-asia/몰디브_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 0,
-  "hanja": 15
- },
- {
-  "file": "/engines/bsli/europe/영국_BSLI_기초생활분석보고서_20261014_EN.html",
   "ko": 0,
   "hanja": 15
  },
@@ -1180,112 +2525,52 @@
   "hanja": 15
  },
  {
-  "file": "/nations/americas/바하마_Λ12_비교분석보고서_20261013_EN.html",
+  "file": "/engines/bsli/europe/영국_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 0,
+  "hanja": 15
+ },
+ {
+  "file": "/engines/bsli/northeast-asia/중국_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 0,
+  "hanja": 15
+ },
+ {
+  "file": "/engines/bsli/americas/멕시코_BSLI_기초생활분석보고서_20261014_EN.html",
+  "ko": 0,
+  "hanja": 15
+ },
+ {
+  "file": "/nations/middle-east/아제르바이잔_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 6,
   "hanja": 8
  },
  {
-  "file": "/nations/americas/그레나다_Λ12_비교분석보고서_20261013_EN.html",
+  "file": "/nations/middle-east/바레인_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 6,
   "hanja": 8
  },
  {
-  "file": "/nations/americas/바베이도스_Λ12_비교분석보고서_20261013_EN.html",
+  "file": "/nations/middle-east/오만_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 6,
   "hanja": 8
  },
  {
-  "file": "/nations/americas/가이아나_Λ12_비교분석보고서_20261013_EN.html",
+  "file": "/nations/middle-east/알제리_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 6,
   "hanja": 8
  },
  {
-  "file": "/nations/americas/도미니카연방_Λ12_비교분석보고서_20261013_EN.html",
+  "file": "/nations/middle-east/카타르_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 6,
   "hanja": 8
  },
  {
-  "file": "/nations/americas/니카라과_Λ12_비교분석보고서_20261013_EN.html",
+  "file": "/nations/middle-east/쿠웨이트_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 6,
   "hanja": 8
  },
  {
-  "file": "/nations/southeast-asia/태국_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 10,
-  "hanja": 4
- },
- {
-  "file": "/nations/africa/짐바브웨_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 6,
-  "hanja": 8
- },
- {
-  "file": "/nations/africa/말라위_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 6,
-  "hanja": 8
- },
- {
-  "file": "/nations/africa/모리타니_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 6,
-  "hanja": 8
- },
- {
-  "file": "/nations/africa/코트디부아르_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 6,
-  "hanja": 8
- },
- {
-  "file": "/nations/africa/베냉_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 6,
-  "hanja": 8
- },
- {
-  "file": "/nations/africa/지부티_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 6,
-  "hanja": 8
- },
- {
-  "file": "/nations/africa/남수단_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 6,
-  "hanja": 8
- },
- {
-  "file": "/nations/africa/토고_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 6,
-  "hanja": 8
- },
- {
-  "file": "/nations/africa/카메룬_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 6,
-  "hanja": 8
- },
- {
-  "file": "/nations/africa/기니_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 6,
-  "hanja": 8
- },
- {
-  "file": "/nations/africa/에스와티니_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 6,
-  "hanja": 8
- },
- {
-  "file": "/nations/africa/카보베르데_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 6,
-  "hanja": 8
- },
- {
-  "file": "/nations/africa/레소토_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 6,
-  "hanja": 8
- },
- {
-  "file": "/nations/africa/적도기니_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 6,
-  "hanja": 8
- },
- {
-  "file": "/nations/africa/세네갈_Λ12_비교분석보고서_20261013_EN.html",
+  "file": "/nations/middle-east/요르단_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 6,
   "hanja": 8
  },
@@ -1295,7 +2580,12 @@
   "hanja": 8
  },
  {
-  "file": "/nations/africa/앙골라_Λ12_비교분석보고서_20261013_EN.html",
+  "file": "/nations/africa/카메룬_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/africa/세네갈_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 6,
   "hanja": 8
  },
@@ -1305,7 +2595,12 @@
   "hanja": 8
  },
  {
-  "file": "/nations/africa/차드_Λ12_비교분석보고서_20261013_EN.html",
+  "file": "/nations/africa/시에라리온_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/africa/베냉_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 6,
   "hanja": 8
  },
@@ -1315,7 +2610,87 @@
   "hanja": 8
  },
  {
+  "file": "/nations/africa/코모로_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/africa/말라위_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/africa/앙골라_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/africa/차드_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/africa/적도기니_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/africa/기니_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/africa/지부티_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/africa/카보베르데_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/africa/에스와티니_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/africa/레소토_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
   "file": "/nations/africa/기니비사우_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/africa/토고_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/africa/짐바브웨_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/africa/모리타니_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/africa/모리셔스_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/africa/남수단_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/africa/코트디부아르_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 6,
   "hanja": 8
  },
@@ -1330,19 +2705,204 @@
   "hanja": 8
  },
  {
-  "file": "/nations/africa/모리셔스_Λ12_비교분석보고서_20261013_EN.html",
+  "file": "/nations/europe/덴마크_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 6,
   "hanja": 8
  },
  {
-  "file": "/nations/africa/코모로_Λ12_비교분석보고서_20261013_EN.html",
+  "file": "/nations/europe/벨라루스_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 6,
   "hanja": 8
  },
  {
-  "file": "/nations/africa/시에라리온_Λ12_비교분석보고서_20261013_EN.html",
+  "file": "/nations/europe/벨기에_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 6,
   "hanja": 8
+ },
+ {
+  "file": "/nations/europe/네덜란드_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/europe/모나코_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/europe/산마리노_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/europe/불가리아_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/europe/룩셈부르크_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/europe/리투아니아_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/europe/몬테네그로_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/europe/스웨덴_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/europe/리히텐슈타인_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/europe/북마케도니아_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/europe/루마니아_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/oceania/나우루_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/oceania/팔라우_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/oceania/파푸아뉴기니_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/oceania/뉴질랜드_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/oceania/솔로몬제도_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/northeast-asia/마카오_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/americas/자메이카_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/americas/니카라과_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/americas/트리니다드토바고_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/americas/우루과이_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/americas/세인트빈센트그레나딘_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/americas/세인트루시아_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/americas/도미니카연방_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/americas/가이아나_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/americas/세인트키츠네비스_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/americas/수리남_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/americas/온두라스_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/americas/벨리즈_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/americas/앤티가바부다_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/americas/바하마_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/americas/바베이도스_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/americas/코스타리카_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/americas/그레나다_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/americas/파나마_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 8
+ },
+ {
+  "file": "/nations/southeast-asia/태국_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 10,
+  "hanja": 4
+ },
+ {
+  "file": "/engines/opinion/청해칼럼_정체된산업의정점_20261125_EN.html",
+  "ko": 12,
+  "hanja": 2
  },
  {
   "file": "/engines/ui/KOR_report_EN.html",
@@ -1353,11 +2913,6 @@
   "file": "/engines/ui/world_judgment_EN.html",
   "ko": 14,
   "hanja": 0
- },
- {
-  "file": "/engines/bsli/northeast-asia/중국_BSLI_기초생활분석보고서_20261014_EN.html",
-  "ko": 0,
-  "hanja": 14
  },
  {
   "file": "/nations/south-asia/인도_Λ12_비교분석보고서_20261013_EN.html",
@@ -1375,16 +2930,6 @@
   "hanja": 13
  },
  {
-  "file": "/nations/northeast-asia/v9.12_northkorea_20260502_EN.html",
-  "ko": 9,
-  "hanja": 3
- },
- {
-  "file": "/nations/americas/LatAm_3rd_Series_Lambda12v912_20260504_EN.html",
-  "ko": 8,
-  "hanja": 4
- },
- {
   "file": "/nations/middle-east/MiddleEast_Central_Lambda12v914_20260506_EN.html",
   "ko": 8,
   "hanja": 4
@@ -1395,12 +2940,7 @@
   "hanja": 4
  },
  {
-  "file": "/nations/africa/라이베리아_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 6,
-  "hanja": 6
- },
- {
-  "file": "/nations/africa/가봉_Λ12_비교분석보고서_20261013_EN.html",
+  "file": "/nations/africa/부르키나파소_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 6,
   "hanja": 6
  },
@@ -1410,14 +2950,54 @@
   "hanja": 6
  },
  {
-  "file": "/nations/africa/부르키나파소_Λ12_비교분석보고서_20261013_EN.html",
+  "file": "/nations/africa/보츠와나_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 6,
   "hanja": 6
  },
  {
-  "file": "/nations/africa/보츠와나_Λ12_비교분석보고서_20261013_EN.html",
+  "file": "/nations/africa/가봉_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 6,
   "hanja": 6
+ },
+ {
+  "file": "/nations/africa/라이베리아_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 6
+ },
+ {
+  "file": "/nations/europe/몰타_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 6
+ },
+ {
+  "file": "/nations/europe/노르웨이_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 6
+ },
+ {
+  "file": "/nations/europe/라트비아_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 6
+ },
+ {
+  "file": "/nations/europe/코소보_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 6
+ },
+ {
+  "file": "/nations/europe/스위스_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 6
+ },
+ {
+  "file": "/nations/northeast-asia/v9.12_northkorea_20260502_EN.html",
+  "ko": 9,
+  "hanja": 3
+ },
+ {
+  "file": "/nations/americas/LatAm_3rd_Series_Lambda12v912_20260504_EN.html",
+  "ko": 8,
+  "hanja": 4
  },
  {
   "file": "/engines/ui/국가보고서_구독판_LKA_v2.0_20260725_1_EN.html",
@@ -1425,14 +3005,14 @@
   "hanja": 5
  },
  {
-  "file": "/nations/southeast-asia/싱가포르_Λ12_비교분석보고서_20261013_EN.html",
-  "ko": 6,
-  "hanja": 5
- },
- {
   "file": "/nations/africa/에리트레아_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 7,
   "hanja": 4
+ },
+ {
+  "file": "/nations/southeast-asia/싱가포르_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 5
  },
  {
   "file": "/engines/ui/국가보고서_구독판_BOL_v2.0_20260725_1_EN.html",
@@ -1450,6 +3030,11 @@
   "hanja": 11
  },
  {
+  "file": "/nations/middle-east/리비아_Λ12_비교분석보고서_20261013_EN.html",
+  "ko": 6,
+  "hanja": 4
+ },
+ {
   "file": "/nations/northeast-asia/v9.12_taiwan_20260502_EN.html",
   "ko": 4,
   "hanja": 6
@@ -1465,39 +3050,14 @@
   "hanja": 4
  },
  {
-  "file": "/nations/middle-east/리비아_Λ12_비교분석보고서_20261013_EN.html",
+  "file": "/engines/press/세계시위_주간브리핑_20261117_EN.html",
+  "ko": 9,
+  "hanja": 0
+ },
+ {
+  "file": "/nations/americas/trump_lameduck_observation_v4_20261203_EN.html",
   "ko": 6,
-  "hanja": 4
- },
- {
-  "file": "/nations/northeast-asia/v9.12_korea_20260502_EN.html",
-  "ko": 4,
-  "hanja": 3
- },
- {
-  "file": "/nations/northeast-asia/v9.12_japan_20260502_EN.html",
-  "ko": 4,
-  "hanja": 3
- },
- {
-  "file": "/nations/southeast-asia/v9.12_cambodia_20260502_EN.html",
-  "ko": 4,
-  "hanja": 3
- },
- {
-  "file": "/nations/southeast-asia/인도네시아_Λ12_비교분석보고서_20260717_EN.html",
-  "ko": 0,
-  "hanja": 7
- },
- {
-  "file": "/nations/europe/v9.12_hungary_20260502_EN.html",
-  "ko": 4,
-  "hanja": 3
- },
- {
-  "file": "/nations/europe/v9.12_bosnia_20260502_EN.html",
-  "ko": 4,
-  "hanja": 3
+  "hanja": 2
  },
  {
   "file": "/nations/europe/v9.12_greece_20260502_EN.html",
@@ -1510,14 +3070,44 @@
   "hanja": 3
  },
  {
-  "file": "/engines/ui/국가보고서_구독판_봉기코호트비교_v1.0_20260725_1_EN.html",
-  "ko": 7,
-  "hanja": 0
+  "file": "/nations/europe/v9.12_bosnia_20260502_EN.html",
+  "ko": 4,
+  "hanja": 3
+ },
+ {
+  "file": "/nations/europe/v9.12_hungary_20260502_EN.html",
+  "ko": 4,
+  "hanja": 3
+ },
+ {
+  "file": "/nations/northeast-asia/v9.12_korea_20260502_EN.html",
+  "ko": 4,
+  "hanja": 3
+ },
+ {
+  "file": "/nations/northeast-asia/v9.12_japan_20260502_EN.html",
+  "ko": 4,
+  "hanja": 3
+ },
+ {
+  "file": "/nations/southeast-asia/인도네시아_Λ12_비교분석보고서_20260717_EN.html",
+  "ko": 0,
+  "hanja": 7
+ },
+ {
+  "file": "/nations/southeast-asia/v9.12_cambodia_20260502_EN.html",
+  "ko": 4,
+  "hanja": 3
  },
  {
   "file": "/engines/reverbant/미국_2026중간선거예측_v4.3_20260929_EN.html",
   "ko": 0,
   "hanja": 7
+ },
+ {
+  "file": "/engines/ui/국가보고서_구독판_봉기코호트비교_v1.0_20260725_1_EN.html",
+  "ko": 7,
+  "hanja": 0
  },
  {
   "file": "/engines/afro/lambda_s40_AFRO_v02_EN.html",
@@ -1540,17 +3130,22 @@
   "hanja": 2
  },
  {
-  "file": "/engines/ui/국가보고서_구독판_ETH_v2.0_20260927_EN.html",
-  "ko": 0,
-  "hanja": 5
- },
- {
   "file": "/engines/methodology/SCDI_methodology_EN.html",
   "ko": 0,
   "hanja": 5
  },
  {
-  "file": "/nations/americas/Mexico_Lambda12v912_20260504_EN.html",
+  "file": "/engines/ui/국가보고서_구독판_ETH_v2.0_20260927_EN.html",
+  "ko": 0,
+  "hanja": 5
+ },
+ {
+  "file": "/nations/middle-east/이란전쟁_중간관측보고서1_v1.0_20261209_EN.html",
+  "ko": 0,
+  "hanja": 4
+ },
+ {
+  "file": "/nations/europe/안도라_Λ12_비교분석보고서_20261013_EN.html",
   "ko": 0,
   "hanja": 4
  },
@@ -1560,7 +3155,12 @@
   "hanja": 4
  },
  {
-  "file": "/nations/climate/Maldives_Lambda12v913_GEI_20260504_EN.html",
+  "file": "/nations/americas/Mexico_Lambda12v912_20260504_EN.html",
+  "ko": 0,
+  "hanja": 4
+ },
+ {
+  "file": "/nations/middle-east/v1.0_이란단독편_20260429_EN.html",
   "ko": 0,
   "hanja": 2
  },
@@ -1580,7 +3180,7 @@
   "hanja": 2
  },
  {
-  "file": "/nations/middle-east/v1.0_이란단독편_20260429_EN.html",
+  "file": "/nations/climate/Maldives_Lambda12v913_GEI_20260504_EN.html",
   "ko": 0,
   "hanja": 2
  },
@@ -1595,21 +3195,6 @@
   "hanja": 2
  },
  {
-  "file": "/engines/ui/국가봉기벡터보고서_IRN_2호_v2.0_20260725_2_EN.html",
-  "ko": 0,
-  "hanja": 2
- },
- {
-  "file": "/engines/axioms/인계루프_행성계설계_v2.0_20260720_EN.html",
-  "ko": 0,
-  "hanja": 2
- },
- {
-  "file": "/engines/methodology/PPI_methodology_EN.html",
-  "ko": 0,
-  "hanja": 2
- },
- {
   "file": "/engines/methodology/NCI_methodology_EN.html",
   "ko": 0,
   "hanja": 2
@@ -1620,12 +3205,27 @@
   "hanja": 2
  },
  {
+  "file": "/engines/methodology/PPI_methodology_EN.html",
+  "ko": 0,
+  "hanja": 2
+ },
+ {
   "file": "/engines/methodology/LCI_methodology_EN.html",
   "ko": 0,
   "hanja": 2
  },
  {
-  "file": "/engines/methodology/GEI_methodology_EN.html",
+  "file": "/engines/ui/국가봉기벡터보고서_IRN_2호_v2.0_20260725_2_EN.html",
+  "ko": 0,
+  "hanja": 2
+ },
+ {
+  "file": "/engines/axioms/인계루프_행성계설계_v2.0_20260720_EN.html",
+  "ko": 0,
+  "hanja": 2
+ },
+ {
+  "file": "/engines/ui/top30/지침서궤적_미국이스라엘_20261105_EN.html",
   "ko": 0,
   "hanja": 2
  }
