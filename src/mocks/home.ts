@@ -82,6 +82,20 @@ export type FeaturedReport = {
 
 export const featuredReports: FeaturedReport[] = [
   {
+    id: "r-031",
+    category: "봉기지수 · 세계 관찰",
+    categoryEn: "Uprising Index · World Observation",
+    date: "2026-12-23",
+    author: "늘푸른바다 사회동역학연구소",
+    title: "Z세대 시위 이후 26개국의 변화와 한국",
+    titleEn: "26 Countries After the Gen Z Protests, and Korea",
+    excerpt: "Z세대 시위를 겪은 26개국이 지금 어떤 상태인지 정리했다. 정권이 무너진 곳은 7개국이고, 시위 세력이 직접 권력에 이른 곳은 네팔과 정부 구성 전인 세르비아 두 곳뿐이다. 좁고 분명한 요구는 자주 관철됐지만, 시위가 요구한 구조개혁을 끝낸 나라는 확인되지 않았다. 결과를 가른 요인으로 군과 집권 엘리트의 이탈, 시위의 선거 조직화를 짚고, 한국의 1987년 6월항쟁과 2026년 12월 학생총회를 나란히 놓았다. 기준 시각은 12월 23일 오전이다.",
+    excerptEn: "This report sets out where 26 countries stand after their Gen Z protests. Governments fell in seven, and protesters themselves reached power in only two: Nepal and Serbia, where a government has yet to be formed. Narrow, clear demands were often met, but no country was confirmed to have completed the structural reforms the protests called for. It identifies the defection of the military and ruling elites, and the turn from protest to electoral organisation, as the factors that separated the outcomes, and places Korea's June 1987 uprising beside the student assemblies of December 2026. Information is as of the morning of 23 December.",
+    image: "/images/cards/r-031.svg",
+    tone: "dark" as const,
+    htmlPath: "/engines/ui/UI_GenZ_26Countries_Korea_v1.0_20261223.html",
+  },
+  {
     id: "r-030",
     category: "분쟁 관측 · 이란 전쟁",
     categoryEn: "Conflict Observation · Iran War",

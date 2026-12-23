@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<rect width="800" height="600" fill="#2A3D35"/><rect x="0" y="0" width="800" height="6" fill="#B8850E"/>
+<g fill="none" stroke="#8fae9f" stroke-width="2" opacity="0.7"><path d="M210 440C400 440 400 415 590 415"/><path d="M210 440C400 440 400 470 590 470"/><path d="M210 495C400 495 400 470 590 470"/><path d="M210 495C400 495 400 525 590 525"/></g>
+<path d="M210 440C400 440 400 415 590 415" fill="none" stroke="#EFC97A" stroke-width="3"/>
+<g fill="#C8E0DC"><circle cx="210" cy="440" r="10"/><circle cx="210" cy="495" r="10"/><circle cx="590" cy="470" r="10"/><circle cx="590" cy="525" r="10"/></g><circle cx="590" cy="415" r="12" fill="#EFC97A"/>
+<text x="400" y="150" text-anchor="middle" font-family="'Courier New',monospace" font-size="16" fill="#C8E0DC" letter-spacing="3">봉기지수 · 세계 관찰</text>
+<text x="400" y="230" text-anchor="middle" font-family="Georgia,serif" font-size="42" font-weight="bold" fill="#EFC97A">Z세대 시위 이후</text>
+<text x="400" y="292" text-anchor="middle" font-family="Georgia,serif" font-size="32" fill="#F5F3EE">26개국의 변화와 한국</text>
+<text x="400" y="342" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#C8E0DC">시위의 배경 · 귀결 · 결과를 가른 요인 · 1987년과 2026년</text>
+<text x="400" y="580" text-anchor="middle" font-family="'Courier New',monospace" font-size="13" fill="#8fae9f">Uprising Index · everbluesea.org · 2026-12-23</text>
+</svg>
