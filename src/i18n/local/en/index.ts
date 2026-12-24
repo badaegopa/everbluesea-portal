@@ -21,7 +21,7 @@ export default {
   engines_sub: "Four core engines and eight sub-engines measure social phenomena across layers.",
   papers_label: "Papers · Research",
   papers_title: "Research Papers",
-  papers_sub: "SSRN · Giseub Kim · ORCID 0009-0004-7638-0182",
+  papers_sub: "SSRN · Giseob Kim · ORCID 0009-0004-7638-0182",
   about_label: "About the Lab",
   about_title: "Data is a record made by people.\nWe rewrite the sentences\nof society from those records.",
   about_compass: "A compass pointing to the suffering of the people",

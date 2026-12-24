@@ -21,7 +21,7 @@ export default {
   engines_sub: "4개 핵심 엔진과 8개 하위엔진이 사회 현상을 다층적으로 계측합니다.",
   papers_label: "Papers · Research",
   papers_title: "논문 및 연구 보고서",
-  papers_sub: "SSRN · Giseub Kim · ORCID 0009-0004-7638-0182",
+  papers_sub: "SSRN · Giseob Kim · ORCID 0009-0004-7638-0182",
   about_label: "About the Lab",
   about_title: "데이터는 사람이 만든 기록입니다.\n저희는 그 기록에서\n사회의 문장을 다시 씁니다.",
   about_compass: "민중의 고통을 가리키는 나침반",

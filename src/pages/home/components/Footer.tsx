@@ -88,7 +88,7 @@ export default function Footer() {
               ORCID 0009-0004-7638-0182
             </p>
             <p className="font-mono text-xs text-white/40">
-              SSRN · Giseub Kim
+              SSRN · Giseob Kim
             </p>
             <p className="mt-3 text-sm text-white/50">
               협찬 및 협업 문의

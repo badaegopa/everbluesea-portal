@@ -452,7 +452,7 @@ export const engineDetails: Record<string, EngineDetail> = {
     classification: "탄성복원 · 소성변형 · 취성파괴 — 3가지 사회 반응 유형",
     classificationEn: "Elastic Recovery · Plastic Deformation · Brittle Fracture",
     axiomsQuote: "도화선은 항상 가장 이타적인 것에 반하는 단 하나의 사건이다. 화약의 양은 P_BSLI가 결정하고, 폭발 경로는 E_A2가 결정하고, 도화선에 불을 붙이는 것은 항상 Layer −1이다.", axiomsQuoteEn: "The fuse is always a single event that violates what is most altruistic. The amount of gunpowder is set by P_BSLI, the explosion path by E_A2, and it is always Layer −1 that lights the fuse.",
-    axiomsQuoteBy: "청해(淸海) 김기섭 · REVERBANT v1.1 · 2026-07-03", axiomsQuoteByEn: "Cheonghae (淸海) Giseub Kim · REVERBANT v1.1 · 2026-07-03",
+    axiomsQuoteBy: "청해(淸海) 김기섭 · REVERBANT v1.1 · 2026-07-03", axiomsQuoteByEn: "Cheonghae (淸海) Giseob Kim · REVERBANT v1.1 · 2026-07-03",
     axioms: [
       { id: "A0", name: "존재론적 분리", nameEn: "Ontological Separation", summary: "국가 상태벡터와 서민 섭동벡터는 독립이다", summaryEn: "The state vector of the nation and the grassroots perturbation vector are independent", detail: "Λ¹²는 국가 사회구조의 거시 상태벡터(설계층), BSLI는 서민 생활 고통의 외부 섭동벡터(피설계층)다. 두 층위는 서로 독립적으로 존재한다.", detailEn: "Λ¹² is the macro state vector of the national social structure (design layer); BSLI is the external perturbation vector of grassroots hardship (designed-upon layer). The two strata exist independently." },
       { id: "A1", name: "조준 불변성", nameEn: "Target Invariance", summary: "어떤 차원이 흔들려도 최종 조준점은 A2다", summaryEn: "Whichever dimension shakes, the final target is always A2", detail: "12차원 중 어떤 차원이 임계에 도달하더라도, BSLI 섭동의 최종 조준점은 항상 제도신뢰(A2)로 수렴한다.", detailEn: "Whichever of the 12 dimensions reaches its threshold, the final target of BSLI perturbation always converges on institutional trust (A2)." },

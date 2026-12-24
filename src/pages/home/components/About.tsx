@@ -63,7 +63,7 @@ export default function About() {
         {/* Institute info row */}
         <div className="mt-14 md:mt-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
           {[
-            { k: "청해(淸海) 김기섭", u: "", t: "Director · Giseub Kim" },
+            { k: "청해(淸海) 김기섭", u: "", t: "Director · Giseob Kim" },
             { k: "0009-0004-7638-0182", u: "", t: "ORCID" },
             { k: "2026", u: "", t: "설립 연도" },
             { k: "everbluesea.org", u: "", t: "Website" },
