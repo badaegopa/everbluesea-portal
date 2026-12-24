@@ -47,7 +47,7 @@
   <!-- A7 (밴드 내 · 척추) -->
   <line x1="400" y1="330" x2="400" y2="490" stroke="#C0392B" stroke-width="1.6" opacity="0.5"/>
   <circle cx="400" cy="490" r="10" fill="#C0392B" opacity="0.9"/>
-  <text x="400" y="512" font-family="Courier New,monospace" font-size="11" fill="#C0392B" text-anchor="middle" font-weight="bold">A7 사회자본</text>
+  <text x="400" y="512" font-family="Courier New,monospace" font-size="11" fill="#C0392B" text-anchor="middle" font-weight="bold">A7 사회구조</text>
   <!-- A8 (밴드 내 · 척추) -->
   <line x1="400" y1="330" x2="256" y2="437" stroke="#C0392B" stroke-width="1.6" opacity="0.5"/>
   <circle cx="256" cy="437" r="10" fill="#C0392B" opacity="0.9"/>
